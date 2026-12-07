@@ -1,0 +1,1099 @@
+{
+  "schemaVersion": 1,
+  "id": "tsa-khoa-hoc-01",
+  "title": "TSA Đề 01 - Phần Tư duy Khoa học",
+  "description": "Đề luyện thi Đánh giá Tư duy (TSA) 2026 - Đề 01, Phần 3: Tư duy Khoa học / Giải quyết vấn đề (Vật lý, Hóa học, Sinh học - 40 câu hỏi, 60 phút).",
+  "durationMinutes": 60,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Vật lý — Bài đọc 1: Điện và Từ (Câu 1–7)",
+      "content": "Nam châm và điện tích cho thấy những điểm tương đồng nhất định. Ví dụ, cả nam châm và điện tích đều có thể tác dụng lực lên môi trường xung quanh chúng. Lực này, khi được tạo ra bởi một nam châm, được gọi là **từ trường**. Khi nó được tạo ra bởi một điện tích, lực được gọi là **điện trường**. Người ta đã quan sát thấy rằng cường độ của cả từ trường và điện trường đều tỉ lệ nghịch với bình phương khoảng cách giữa một nam châm hoặc một điện tích và các vật thể mà chúng tác động.\n\nDưới đây, ba nhà khoa học tranh luận về mối quan hệ giữa điện và từ.\n\n**Nhà khoa học 1:**\n\nĐiện và từ là hai hiện tượng khác nhau. Các vật liệu như sắt, coban và niken chứa các miền từ tính: các vùng từ tính nhỏ, mỗi vùng có hai cực. Thông thường, các miền có hướng ngẫu nhiên và không thẳng hàng, vì vậy từ tính của một số miền sẽ triệt tiêu từ tính của các miền khác; tuy nhiên, trong nam châm, các miền sắp xếp theo cùng một hướng, tạo ra hai cực của nam châm và gây từ tính.\n\nNgược lại, điện là một điện tích chuyển động được gây ra bởi dòng điện tử chạy qua vật liệu. Các electron di chuyển qua vật liệu từ vùng có điện thế cao hơn (điện tích âm hơn) sang vùng có điện thế thấp hơn (điện tích dương hơn). Chúng ta có thể đo dòng điện tử này dưới dạng dòng điện, nghĩa là lượng điện tích được truyền trong một khoảng thời gian.\n\n**Nhà khoa học 2:**\n\nĐiện và từ là những hiện tượng tương tự nhau; tuy nhiên, cái này không thể được rút gọn thành cái kia. Điện bao gồm hai loại điện tích: điện tích dương và điện tích âm. Mặc dù điện có thể xảy ra ở dạng chuyển động (ở dạng dòng điện hoặc điện tích di chuyển qua dây dẫn), nó cũng có thể xảy ra ở dạng tĩnh. Tĩnh điện không liên quan đến điện tích di chuyển. Thay vào đó, các vật thể có thể có phần dư điện tích dương hoặc phần dư điện tích âm — do bị mất hoặc nhận thêm các electron tương ứng. Khi hai điện tích dương tĩnh hoặc hai điện tích âm tĩnh được đặt lại gần nhau, chúng sẽ đẩy nhau. Tuy nhiên, khi một điện tích tĩnh dương và âm được đặt lại gần nhau, chúng sẽ hút nhau.\n\nTương tự như vậy, tất cả các nam châm đều có hai cực. Các cực từ giống nhau thì đẩy nhau, trong khi các cực từ khác nhau thì hút nhau. Nam châm và điện tích tĩnh giống nhau ở chỗ chúng đều thể hiện lực hút và lực đẩy trong những trường hợp tương tự. Tuy nhiên, trong khi các điện tích tĩnh bị cô lập xảy ra trong tự nhiên, không có các cực từ đơn lẻ, bị cô lập. Tất cả các nam châm đều có hai cực không thể tách rời nhau.\n\n**Nhà khoa học 3:**\n\nĐiện và từ là hai mặt của cùng một hiện tượng. Một dòng chuyển động của các electron tạo ra một từ trường xung quanh nó. Như vậy, ở đâu có dòng điện thì ở đó có từ trường. Từ trường do dòng điện tạo ra có phương vuông góc với chiều dòng điện chạy qua.\n\nNgoài ra, một từ trường có thể tạo ra một dòng điện. Điều này có thể xảy ra khi một dây dẫn di chuyển qua từ trường hoặc khi từ trường di chuyển gần dây dẫn điện. Bởi vì từ trường có thể tạo ra điện trường và điện trường có thể tạo ra từ trường, nên chúng ta có thể hiểu điện và từ là các bộ phận của một hiện tượng: **điện từ**."
+    },
+    {
+      "id": "p2",
+      "title": "Vật lý — Bài đọc 2: Đặc trưng của sóng âm và giới hạn nghe của tai người (Câu 8–13)",
+      "content": "Khi sóng âm tác dụng vào tai người, mỗi đặc trưng vật lí của âm (tần số, cường độ âm, mức cường độ âm, đồ thị dao động) gây ra một loại cảm giác riêng, gọi là đặc trưng sinh lí của âm (độ cao, độ to, âm sắc). Những đặc trưng sinh lí của âm liên quan chặt chẽ với những đặc trưng vật lí của âm.\n\nCường độ âm ($I$) là năng lượng được sóng âm truyền qua một đơn vị diện tích đặt vuông góc với phương truyền sóng trong một đơn vị thời gian (đơn vị là $\\text{W/m}^2$). Cường độ âm càng lớn thì cho tai cảm giác nghe thấy âm càng to. Tuy nhiên, độ to của âm không tỉ lệ thuận với cường độ âm. Để so sánh độ to của một âm với độ to chuẩn, người ta dùng đại lượng mức cường độ âm, đo bằng Ben ($\\text{B}$) hoặc đêxiben ($\\text{dB}$), được định nghĩa bằng công thức:\n\n$$L(\\text{dB}) = 10\\lg\\frac{I}{I_0}$$\n\nvới $I_0$ là cường độ âm chuẩn.\n\nDo đặc điểm sinh lí, tai con người chỉ có thể cảm nhận được (nghe thấy) những âm có tần số trong khoảng từ $16\\text{ Hz}$ đến $20\\,000\\text{ Hz}$. Tuy nhiên, để âm thanh gây được cảm giác âm, mức cường độ âm phải lớn hơn một giá trị cực tiểu nào đó gọi là **ngưỡng nghe**. Ngưỡng nghe thay đổi theo tần số của âm. Giá trị cực đại của cường độ âm mà tai có thể chịu đựng được gọi là **ngưỡng đau**. Đây là ngưỡng mà khi vượt quá, nó có thể gây ra cảm giác đau đớn, khó chịu, hoặc thậm chí gây tổn thương cho tai.",
+      "imageUrl": "images/de-01-p2-hearing.png",
+      "imageCaption": "Sơ đồ biểu diễn giới hạn nghe của tai người (Mức cường độ âm theo tần số)."
+    },
+    {
+      "id": "p3",
+      "title": "Hóa học — Bài đọc 1: Chưng cất dầu thô (Câu 14–20)",
+      "content": "Dầu mỏ hay dầu thô được tinh chế bằng cách tách nó thành các sản phẩm phụ khác nhau. Quá trình này được gọi là **chưng cất phân đoạn**, trong đó dầu thô được làm nóng và mỗi loại sản phẩm khác nhau sẽ được chưng cất hoặc tách ra ở các giai đoạn khác nhau. Mỗi sản phẩm được chưng cất ở những khoảng nhiệt độ nhất định và được thu vào các bể chứa riêng biệt. Quá trình lọc dầu được thực hiện trong nồi hơi và tháp phân đoạn.\n\nDầu thô thu được khi làm nóng nồi hơi quá mức đến khoảng $600^\\circ\\text{C}$, lúc này dầu thô sẽ bị bay hơi. Hơi sau đó bốc lên trong tháp đến mức độ nhất định nơi chúng nguội đi và ngưng tụ, theo cấu trúc hóa học của chúng. Khi hơi đạt đến độ cao trong tháp nơi nhiệt độ trong cột bằng điểm sôi của chất, hơi chuyển hóa thành chất lỏng (xảy ra hiện tượng ngưng tụ), thu thập trong máng và chảy vào các bể chứa khác nhau để lưu trữ, như trong **Bảng 1**. Bảng 1 bên dưới tóm tắt đặc điểm của sản phẩm phụ thu được từ quá trình chưng cất phân đoạn dầu mỏ:\n\n| Phân đoạn | Số nguyên tử carbon gần đúng trong hydrocarbon | Khoảng nhiệt độ sôi gần đúng ($^\\circ\\text{C}$) |\n| :--- | :---: | :---: |\n| Khí dầu mỏ | $1 - 4$ ($\\text{C}_1 - \\text{C}_4$) | $< 25$ |\n| Xăng | $4 - 12$ ($\\text{C}_4 - \\text{C}_{12}$) | $40 - 100$ |\n| Dầu hỏa | $12 - 16$ ($\\text{C}_{12} - \\text{C}_{16}$) | $150 - 240$ |\n| Dầu khí | $14 - 18$ ($\\text{C}_{14} - \\text{C}_{18}$) | $220 - 300$ |\n| Dầu nhiên liệu | $19 - 25$ ($\\text{C}_{19} - \\text{C}_{25}$) | $250 - 320$ |\n| Dầu bôi trơn | $20 - 40$ ($\\text{C}_{20} - \\text{C}_{40}$) | $300 - 350$ |\n| Nhựa đường | $> 70$ ($> \\text{C}_{70}$) | $> 350$ |\n\n*(Từ trên xuống dưới trong bảng: nhiệt độ sôi và độ nhớt tăng dần.)*",
+      "imageUrl": "images/de-01-p3-table1.png",
+      "imageCaption": "Bảng 1: Đặc điểm các phân đoạn thu được từ quá trình chưng cất phân đoạn dầu mỏ."
+    },
+    {
+      "id": "p4",
+      "title": "Hóa học — Bài đọc 2: Hiện tượng phú dưỡng (Câu 21–26)",
+      "content": "Các nhà khoa học đã quan sát thấy **hiện tượng phú dưỡng** diễn ra nhanh chóng tại một hồ nước ở một địa phương, với tốc độ cao hơn nhiều so với các hồ khác trong cùng khu vực. Hiện tượng phú dưỡng là sự lão hóa của hồ dẫn đến sự gia tăng mức độ cao của thực vật và trầm tích tích lũy, gây ra bởi sự tích tụ các chất dinh dưỡng như nitrate ($\\text{NO}_3^-$) và phosphate ($\\text{PO}_4^{3-}$). Hiện tượng phú dưỡng nhanh có hại vì nó dẫn đến sự chết dần các loài cá nước lạnh như cá hồi. Các nhà nghiên cứu đã thực hiện các thí nghiệm sau đây để xác định nguồn gốc sự tăng lên có thể có của $\\text{NO}_3^-$ và $\\text{PO}_4^{3-}$.\n\n**Thí nghiệm 1:**\n\nCác nhà khoa học nghi ngờ rằng một nguồn dinh dưỡng là dòng trung chuyển chặn dòng chảy từ đất nông nghiệp nơi thuốc trừ sâu và chất thải động vật được tìm thấy. Các mẫu nước được thu trong vài ngày từ luồng đó (**Trạm A**) cũng như một luồng cấp khác (**Trạm B**) không ở gần nông trại. Kết quả được thể hiện trong **Bảng 1**.\n\n**Thí nghiệm 2:**\n\nCác nhà khoa học cũng cho rằng có một nguồn chất dinh dưỡng có hại xâm nhập vào hồ có nguồn gốc từ sân golf. Các mẫu nước được lấy từ hồ ở các khoảng cách khác nhau ($0\\text{ m}$, $100\\text{ m}$ và $200\\text{ m}$) tính từ sân golf trong bốn ngày liên tiếp và định lượng nồng độ $\\text{NO}_3^-$, $\\text{PO}_4^{3-}$ và chất diệp lục. Kết quả được mô tả trong **Bảng 2** *(Sáng ngày thứ 3 trong khảo sát, phân bón được thêm vào thảm cỏ trên sân golf; $\\text{ppb}^*$: đơn vị đo hàm lượng nhỏ — part per billion)*.",
+      "images": [
+        {
+          "url": "images/de-01-p4-table1.png",
+          "caption": "Bảng 1: Nồng độ ion $\\text{NO}_3^-$ và $\\text{PO}_4^{3-}$ ($\\text{mg/L}$) tại Trạm A và Trạm B qua 4 ngày (Thí nghiệm 1)."
+        },
+        {
+          "url": "images/de-01-p4-table2.png",
+          "caption": "Bảng 2: Nồng độ chất diệp lục ($\\text{ppb}$), $\\text{PO}_4^{3-}$ và $\\text{NO}_3^-$ ($\\text{mg/L}$) theo khoảng cách từ sân golf qua 4 ngày (Thí nghiệm 2)."
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "title": "Sinh học — Bài đọc 1: Nấm men và nấm mốc (Câu 27–33)",
+      "content": "Nấm men và nấm mốc là nhóm vi sinh vật rất đa dạng, cho đến nay có hơn $400\\,000$ loài nấm men và nấm mốc đã được mô tả. Đây là nhóm vi sinh vật nhân thực, có vách tế bào là lớp vỏ chitin, có nhân và các bào quan khác. Tất cả các loài nấm men và nấm mốc đều thuộc nhóm vi sinh vật dị dưỡng, chúng cần nguồn carbon hữu cơ để cung cấp năng lượng từ môi trường bên ngoài.\n\nCó thể phân biệt được nấm men và nấm mốc theo khái niệm đơn giản như sau: **nấm mốc** là vi nấm dạng sợi, sinh sản bằng bào tử hay khuẩn ty; **nấm men** là những tế bào đơn tính phát triển theo kiểu nảy chồi, thỉnh thoảng có thể tồn tại ở dạng khuẩn ty giả trong đó các tế bào kết nhau thành chuỗi.\n\nMột số loại nấm mốc, kể cả nấm men cũng có thể gây hại cho sức khỏe con người. Chúng sinh ra chất chuyển hóa độc hại có tên gọi là **mycotoxin**. Hầu hết các độc tố này là những hợp chất ổn định không bị phá hủy trong quá trình nấu ăn và chế biến thực phẩm. Cơ thể người nhiễm số lượng lớn nấm mốc qua ăn uống hay hít phải có thể dẫn đến tình trạng dị ứng và các vấn đề về hô hấp hoặc đau nửa đầu, khó thở, mệt mỏi, phát ban, viêm xoang, tắc mũi và hắt hơi thường xuyên.\n\nNấm men cũng có thể được sử dụng để lên men, chuyển hóa các nguyên liệu thành các sản phẩm khác có giá trị, như rượu, bia, men làm bánh, men sữa chua, và nhiều loại thực phẩm lên men khác.",
+      "images": [
+        {
+          "url": "images/de-01-p5-fig1.png",
+          "caption": "Hình 1: Hình ảnh nấm men (A) và nấm mốc (B)."
+        },
+        {
+          "url": "images/de-01-p5-fig2.png",
+          "caption": "Hình 2: Con đường xâm nhập vào cơ thể người của nấm mốc."
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "Trong một thí nghiệm, một thanh sắt không có từ tính được nung nóng và để nguội, được đặt theo hướng Bắc – Nam với từ trường của Trái Đất. Sau khi nguội, thanh sắt được phát hiện có từ tính. Nhà khoa học 1 rất có thể sẽ giải thích kết quả này bằng cách nói điều nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thí nghiệm đã làm cho hai cực từ của thanh di chuyển sao cho chúng thẳng hàng với từ trường của Trái Đất."
+        },
+        {
+          "id": "b",
+          "text": "Giữa điện trường của thanh và từ trường của Trái Đất xảy ra hiện tượng giao thoa làm cho thanh có từ tính."
+        },
+        {
+          "id": "c",
+          "text": "Thí nghiệm cho phép các miền từ tính của thanh thẳng hàng, làm cho thanh có từ tính."
+        },
+        {
+          "id": "d",
+          "text": "Thí nghiệm đã làm cho các miền từ trường của thanh chuyển động không thẳng hàng với nhau."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Theo lập luận của **Nhà khoa học 1**, vật liệu sắt chứa các miền từ tính vốn có hướng ngẫu nhiên; khi các miền từ tính sắp xếp thẳng hàng theo cùng một hướng (nhờ quá trình nung nóng và để nguội trong từ trường Trái Đất), thanh sắt sẽ có từ tính. Chọn **C**."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "Khi đặt hai dây dẫn có dòng điện gần nhau, người ta thấy $2$ dây hút nhau với một lực khá nhỏ. Điều này có thể được Nhà khoa học 3 giải thích như thế nào?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mỗi dây tạo ra một từ trường song song với nó và các từ trường này hút nhau."
+        },
+        {
+          "id": "b",
+          "text": "Mỗi dây tạo ra một điện trường vuông góc với nó và các điện trường đẩy nhau."
+        },
+        {
+          "id": "c",
+          "text": "Mỗi dây tạo ra một từ trường vuông góc với nó và các từ trường này tạo ra lực hút lẫn nhau."
+        },
+        {
+          "id": "d",
+          "text": "Điện tích tĩnh trên mỗi dây trong hai dây trở nên hút nhau khi các dây được đặt gần nhau."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Theo **Nhà khoa học 3**, dòng điện tạo ra từ trường có phương vuông góc với chiều dòng điện chạy qua. Hai từ trường do hai dây dẫn tạo ra tương tác với nhau tạo thành lực hút. Chọn **C**."
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "Cho rằng tất cả những nhận xét sau đây đều đúng, điều nào sau đây nếu được tìm thấy sẽ có thể chống lại giả thuyết của Nhà khoa học 1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Từ trường ảnh hưởng đến vị trí của mạt sắt. Tuy nhiên, điện trường không ảnh hưởng đến vị trí của mạt sắt."
+        },
+        {
+          "id": "b",
+          "text": "Dòng điện chạy qua nam châm không làm biến đổi độ lớn của từ trường xung quanh nam châm."
+        },
+        {
+          "id": "c",
+          "text": "Các miền từ tính của vật liệu được tạo ra một phần bởi sự quay (chuyển động) và điện tích của các electron bên trong vật liệu."
+        },
+        {
+          "id": "d",
+          "text": "Khi đặt một cực của nam châm gần dây dẫn có dòng điện chạy qua thì nam châm bị hút vào dây dẫn. Khi đặt cực kia của nam châm về vị trí cũ thì nam châm bị đẩy."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "**Nhà khoa học 1** cho rằng điện và từ là hai hiện tượng khác nhau và từ tính bắt nguồn từ các miền từ tính độc lập với điện. Nếu các miền từ tính lại được tạo ra bởi chuyển động và điện tích của các electron bên trong vật liệu thì điều đó trực tiếp bác bỏ lập luận tách biệt điện và từ của Nhà khoa học 1. Chọn **C**."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "Theo Nhà khoa học 2, điều nào sau đây sẽ là một ví dụ về điện tích tĩnh?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Một vòng làm bằng vật liệu dẫn điện, chẳng hạn như đồng, không bị mất hoặc nhận được các electron."
+        },
+        {
+          "id": "b",
+          "text": "Một vật liệu dẫn điện, chẳng hạn như đồng, được đặt trong từ trường."
+        },
+        {
+          "id": "c",
+          "text": "Một thanh nam châm đặt trong điện trường."
+        },
+        {
+          "id": "d",
+          "text": "Một quả bóng đã được cọ xát vào tóc để nhận các electron dư thừa."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Theo **Nhà khoa học 2**, tĩnh điện xảy ra khi vật thể có phần dư điện tích dương hoặc âm do bị mất hoặc nhận thêm electron. Quả bóng cọ xát vào tóc nhận thêm electron dư thừa là ví dụ điển hình của tĩnh điện. Chọn **D**."
+    },
+    {
+      "id": "q5",
+      "type": "drag_drop_blank",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "Kéo ô thích hợp và thả vào vị trí tương ứng:\n\nNhà khoa học 3 cho rằng {{0}} có thể tạo ra {{1}}.\n\nKhi cuộn dây quay giữa các cực của nam châm thì trong cuộn dây sinh ra dòng điện. Kết quả này đã {{2}} lập luận của Nhà khoa học 3.",
+      "wordBank": [
+        "Ủng hộ",
+        "Suy yếu",
+        "Từ trường",
+        "Điện",
+        "Dòng điện"
+      ],
+      "correctByBlank": {
+        "0": "Dòng điện",
+        "1": "Từ trường",
+        "2": "Ủng hộ"
+      },
+      "partialCredit": true,
+      "explanation": "Nhà khoa học 3 cho rằng **Dòng điện** có thể tạo ra **Từ trường** (và ngược lại, từ trường tạo ra dòng điện khi dây dẫn chuyển động trong từ trường). Việc cuộn dây quay giữa các cực nam châm sinh ra dòng điện đã **Ủng hộ** lập luận của Nhà khoa học 3."
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "Điều nào sau đây sẽ là một ví dụ về điện theo Nhà khoa học 2, nhưng không phải theo Nhà khoa học 1?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hai vật nhiễm điện âm thì đẩy nhau."
+        },
+        {
+          "id": "b",
+          "text": "Vật nhiễm điện dương bị vật nhiễm điện âm hút và nhận thêm electron từ vật nhiễm điện âm."
+        },
+        {
+          "id": "c",
+          "text": "Một dây dẫn các electron từ cực âm của pin đến cực dương."
+        },
+        {
+          "id": "d",
+          "text": "Dòng điện chạy dọc theo dây dẫn giữa vật nhiễm điện âm và vật nhiễm điện dương."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "**Nhà khoa học 1** chỉ định nghĩa điện là điện tích chuyển động (dòng electron), còn **Nhà khoa học 2** bao gồm cả tĩnh điện (không có điện tích di chuyển). Hai vật nhiễm điện âm đẩy nhau là hiện tượng tĩnh điện, nên thuộc phạm vi điện của Nhà khoa học 2 nhưng không phải của Nhà khoa học 1. Chọn **A**."
+    },
+    {
+      "id": "q7",
+      "type": "fill_in_blank",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "Cho khung dây hình vuông cạnh $50\\text{ cm}$ đặt trong từ trường nam châm như hình vẽ. Biết rằng cường độ dòng điện chạy qua khung dây là $I = 2\\text{ A}$, từ trường trong không gian đặt khung dây có độ lớn $B = 0,1\\text{ T}$. Momen của ngẫu lực tác dụng lên khung dây này là {{0}} $\\text{N}\\cdot\\text{m}$.",
+      "imageUrl": "images/de-01-q7.png",
+      "imageCaption": "Khung dây hình vuông mang dòng điện $I$ đặt trong từ trường đều $\\vec{B}$ giữa hai cực $N$ và $S$.",
+      "blanks": [
+        {
+          "index": 0,
+          "acceptedAnswers": [
+            "0,05",
+            "0.05"
+          ],
+          "caseSensitive": false
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "Lực từ tác dụng lên mỗi cạnh khung dây vuông góc với $\\vec{B}$ là:\n\n$$F = IBl = 2 \\cdot 0,1 \\cdot 0,5 = 0,1\\text{ (N)}$$\n\nMomen của ngẫu lực tác dụng lên khung dây là:\n\n$$M = F \\cdot d = 0,1 \\cdot 0,5 = 0,05\\text{ (N}\\cdot\\text{m)}$$"
+    },
+    {
+      "id": "q8",
+      "type": "fill_in_blank",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "Lượng năng lượng được sóng âm truyền qua một đơn vị diện tích đặt vuông góc với phương truyền âm trong một đơn vị thời gian gọi là {{0}}.",
+      "blanks": [
+        {
+          "index": 0,
+          "acceptedAnswers": [
+            "cường độ âm",
+            "Cường độ âm"
+          ],
+          "caseSensitive": false
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "Theo bài đọc, cường độ âm ($I$) là năng lượng được sóng âm truyền qua một đơn vị diện tích đặt vuông góc với phương truyền sóng trong một đơn vị thời gian."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "Trên trục $Ox$, một nguồn âm điểm có công suất không đổi, phát âm đẳng hướng ra môi trường. Hình nào sau đây có thể mô tả đúng sự phụ thuộc của cường độ âm $I$ tại những điểm trên trục $Ox$ theo tọa độ $x$?",
+      "imageUrl": "images/de-01-q9.png",
+      "imageCaption": "Các đồ thị (H1), (H2), (H3), (H4) biểu diễn sự phụ thuộc của $I\\text{ (W/m}^2\\text{)}$ theo $x$.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hình (H1)."
+        },
+        {
+          "id": "b",
+          "text": "Hình (H2)."
+        },
+        {
+          "id": "c",
+          "text": "Hình (H3)."
+        },
+        {
+          "id": "d",
+          "text": "Hình (H4)."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Công thức cường độ âm của nguồn điểm đẳng hướng:\n\n$$I = \\frac{P}{4\\pi x^2}$$\n\nVì $I \\propto \\frac{1}{x^2}$ nên khi $x$ tăng thì $I$ giảm nhanh theo đường cong tiệm cận với cả hai trục tọa độ. Đồ thị phù hợp là **Hình (H4)**. Chọn **D**."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "Một máy bay khi bay ở độ cao $3200\\text{ m}$ gây ra ở mặt đất phía dưới tiếng ồn có mức cường độ âm là $100\\text{ dB}$. Giả thiết máy bay là nguồn điểm, môi trường không hấp thụ âm. Cho biết ngưỡng đau trung bình của tai người có thính giác bình thường là $130\\text{ dB}$. Ở độ cao bao nhiêu thì tiếng ồn của máy bay bắt đầu gây ra cảm giác nhức nhối cho tai người?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$246\\text{ m}$."
+        },
+        {
+          "id": "b",
+          "text": "$101\\text{ m}$."
+        },
+        {
+          "id": "c",
+          "text": "$202\\text{ m}$."
+        },
+        {
+          "id": "d",
+          "text": "$320\\text{ m}$."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Ta có $I = I_0 \\cdot 10^{L/10} = \\frac{P}{4\\pi R^2}$, suy ra:\n\n$$\\frac{I_1}{I_2} = 10^{(L_1 - L_2)/10} = \\left(\\frac{R_2}{R_1}\\right)^2 \\Rightarrow 10^{(100 - 130)/10} = 10^{-3} = \\left(\\frac{R_2}{3200}\\right)^2$$\n\n$$\\Rightarrow R_2 = \\frac{3200}{\\sqrt{1000}} \\approx 101\\text{ m}$$\n\nChọn **B**."
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "Nhận định sau đây là **Đúng** hay **Sai**?\n\n*\"Những âm thanh vượt quá ngưỡng đau là những âm thanh mà tai của con người không nghe được.\"*",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đúng."
+        },
+        {
+          "id": "b",
+          "text": "Sai."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Âm thanh vượt quá ngưỡng đau là những âm thanh rất lớn mà tai người **vẫn nghe thấy**, nhưng chúng gây ra cảm giác đau đớn, khó chịu và có thể gây tổn thương cho tai. Do đó nhận định trên là **Sai**. Chọn **B**."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "Công suất âm thanh cực đại của một máy nghe nhạc gia đình là $10\\text{ W}$. Cho rằng cứ truyền trên khoảng cách $1\\text{ m}$, năng lượng âm bị giảm $5\\%$ so với ban đầu do sự hấp thụ âm của môi trường. Biết $I_0 = 10^{-12}\\text{ W/m}^2$. Nếu mở to hết mức thì mức cường độ âm ở khoảng cách $6\\text{ m}$ gần nhất với giá trị nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$102\\text{ dB}$."
+        },
+        {
+          "id": "b",
+          "text": "$107\\text{ dB}$."
+        },
+        {
+          "id": "c",
+          "text": "$98\\text{ dB}$."
+        },
+        {
+          "id": "d",
+          "text": "$89\\text{ dB}$."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Ở khoảng cách $R = 6\\text{ m}$, năng lượng âm giảm đi $6 \\times 5\\% = 30\\%$, còn lại $70\\%$. Cường độ âm tại đó là:\n\n$$I = \\frac{P \\cdot 70\\%}{4\\pi R^2} = \\frac{10 \\cdot 0,7}{4\\pi \\cdot 6^2} \\approx 0,01547\\text{ W/m}^2$$\n\nMức cường độ âm:\n\n$$L = 10\\lg\\frac{I}{I_0} = 10\\lg\\frac{0,01547}{10^{-12}} \\approx 102\\text{ dB}$$\n\nChọn **A**."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "Hình bên là đồ thị biểu diễn sự phụ thuộc của mức cường độ âm $L$ theo cường độ âm $I$. Cường độ âm chuẩn $I_0$ gần nhất với giá trị nào sau đây?",
+      "imageUrl": "images/de-01-q13.png",
+      "imageCaption": "Đồ thị biểu diễn sự phụ thuộc của mức cường độ âm $L(\\text{B})$ theo cường độ âm $I$.",
+      "options": [
+        {
+          "id": "a",
+          "text": "$0,33a$."
+        },
+        {
+          "id": "b",
+          "text": "$0,31a$."
+        },
+        {
+          "id": "c",
+          "text": "$0,35a$."
+        },
+        {
+          "id": "d",
+          "text": "$0,37a$."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Từ đồ thị, tại cường độ âm $I = a$, ta có mức cường độ âm $L = 0,5\\text{ B}$. Áp dụng công thức $L(\\text{B}) = \\lg\\frac{I}{I_0}$:\n\n$$0,5 = \\lg\\frac{a}{I_0} \\Rightarrow \\frac{a}{I_0} = 10^{0,5} \\approx 3,162 \\Rightarrow I_0 = \\frac{a}{3,162} \\approx 0,316a$$\n\nGiá trị gần nhất trong các phương án là $0,31a$. Chọn **B**."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p3",
+      "prompt": "Theo đoạn ngữ liệu, nhiệt độ tại đó khả năng xảy ra hiện tượng bay hơi của xăng là",
+      "options": [
+        {
+          "id": "a",
+          "text": "nhỏ hơn $0^\\circ\\text{C}$."
+        },
+        {
+          "id": "b",
+          "text": "dưới $40^\\circ\\text{C}$."
+        },
+        {
+          "id": "c",
+          "text": "lớn hơn $40^\\circ\\text{C}$."
+        },
+        {
+          "id": "d",
+          "text": "lớn hơn $70^\\circ\\text{C}$."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Theo **Bảng 1**, phân đoạn xăng có khoảng nhiệt độ sôi gần đúng là $40 - 100^\\circ\\text{C}$. Do đó hiện tượng bay hơi (sôi) của xăng xảy ra ở nhiệt độ lớn hơn $40^\\circ\\text{C}$. Chọn **C**."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p3",
+      "prompt": "Theo đoạn ngữ liệu, sản phẩm phụ nào hình thành trong tháp phân đoạn ngưng tụ trước?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Khí dầu mỏ."
+        },
+        {
+          "id": "b",
+          "text": "Dầu hỏa."
+        },
+        {
+          "id": "c",
+          "text": "Dầu khí."
+        },
+        {
+          "id": "d",
+          "text": "Nhựa đường."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Theo đáp án của đề, **Khí dầu mỏ** có khoảng nhiệt độ sôi thấp nhất ($< 25^\\circ\\text{C}$), tách ra đầu tiên ở đỉnh tháp phân đoạn. Chọn **A**."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p3",
+      "prompt": "Theo Bảng 1 và đoạn ngữ liệu, phương pháp chưng cất phân đoạn sử dụng chất nào sau đây làm nguyên liệu thô?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Xăng."
+        },
+        {
+          "id": "b",
+          "text": "Dầu dư lượng."
+        },
+        {
+          "id": "c",
+          "text": "Dầu thô."
+        },
+        {
+          "id": "d",
+          "text": "Dầu khí."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Phương pháp chưng cất phân đoạn sử dụng **dầu thô** (dầu mỏ) làm nguyên liệu thô để tách thành các phân đoạn sản phẩm khác nhau. Chọn **C**."
+    },
+    {
+      "id": "q17",
+      "type": "fill_in_blank",
+      "points": 1.0,
+      "passageId": "p3",
+      "prompt": "Hoàn thành mệnh đề dưới đây bằng cách điền vào chỗ trống:\n\n*\"Cho rằng naphtha, một sản phẩm phụ khác của dầu mỏ chưng cất, có điểm ngưng tụ khoảng $90 - 160^\\circ\\text{C}$, hai sản phẩm phụ khi chưng cất có thể được tìm thấy liền kề trong tháp phân đoạn là {{0}} và {{1}}.\"*",
+      "blanks": [
+        {
+          "index": 0,
+          "acceptedAnswers": [
+            "xăng",
+            "Xăng"
+          ],
+          "caseSensitive": false
+        },
+        {
+          "index": 1,
+          "acceptedAnswers": [
+            "dầu hỏa",
+            "dầu hoả",
+            "Dầu hỏa",
+            "Dầu hoả"
+          ],
+          "caseSensitive": false
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "Theo **Bảng 1**, xăng có khoảng nhiệt độ sôi $40 - 100^\\circ\\text{C}$ và dầu hỏa có khoảng nhiệt độ sôi $150 - 240^\\circ\\text{C}$. Khoảng nhiệt độ ngưng tụ $90 - 160^\\circ\\text{C}$ của naphtha nằm giữa **xăng** và **dầu hỏa**."
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p3",
+      "prompt": "Mệnh đề dưới đây **Đúng** hay **Sai**?\n\n*\"Theo ngữ liệu, dầu thô bốc hơi ở nhiệt độ cao nhất là $300^\\circ\\text{C}$.\"*",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đúng."
+        },
+        {
+          "id": "b",
+          "text": "Sai."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Nhận định **Sai**, vì theo đoạn ngữ liệu, dầu thô được làm nóng đến khoảng $600^\\circ\\text{C}$ để bay hơi. Chọn **B**."
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p3",
+      "prompt": "Theo đoạn ngữ liệu, khi hơi bốc lên trong tháp phân đoạn",
+      "options": [
+        {
+          "id": "a",
+          "text": "nhiệt độ ngưng tụ chỉ tăng."
+        },
+        {
+          "id": "b",
+          "text": "nhiệt độ ngưng tụ chỉ giảm."
+        },
+        {
+          "id": "c",
+          "text": "nhiệt độ ngưng tụ tăng nhanh, sau đó giảm dần."
+        },
+        {
+          "id": "d",
+          "text": "nhiệt độ ngưng tụ vẫn ổn định ở $600^\\circ\\text{C}$."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Theo đáp án chuẩn của đề thi: chọn **A**."
+    },
+    {
+      "id": "q20",
+      "type": "fill_in_blank",
+      "points": 1.0,
+      "passageId": "p3",
+      "prompt": "Một ô tô sử dụng động cơ xăng có công suất $40\\text{ kW}$, hiệu suất tạo công có ích là $30\\%$; loại xăng ô tô sử dụng là A95 (giả sử loại xăng này có thành phần hóa học gồm iso-octane và $n$-heptane được trộn theo tỉ lệ mol tương ứng là $95:5$). Biết nhiệt đốt cháy của iso-octane và $n$-heptane lần lượt là $-5460\\text{ kJ/mol}$ và $-4825\\text{ kJ/mol}$; khối lượng riêng của xăng A95 ở $20^\\circ\\text{C}$ là $750\\text{ kg/m}^3$. Thể tích khí $\\text{CO}_2$ (ở điều kiện chuẩn, $24,79\\text{ L/mol}$) mà ô tô này phát thải ra khi đi một quãng đường dài $100\\text{ km}$ với vận tốc trung bình $45\\text{ km/h}$ là {{0}} lít. *(Kết quả làm tròn đến hàng phần mười)*",
+      "blanks": [
+        {
+          "index": 0,
+          "acceptedAnswers": [
+            "38726,3",
+            "38726.3"
+          ],
+          "caseSensitive": false
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "Thời gian xe chạy: $t = \\frac{s}{v} = \\frac{100}{45} = \\frac{20}{9}\\text{ h} = 8000\\text{ s}$.\n\nCông có ích động cơ sinh ra:\n\n$$A_{\\text{ích}} = P \\cdot t = 40\\,000 \\cdot 8000 = 3,2 \\times 10^8\\text{ J} = 320\\,000\\text{ kJ}$$\n\nNhiệt lượng toàn phần cần cung cấp từ việc đốt cháy xăng (với $H = 30\\%$):\n\n$$Q = \\frac{A_{\\text{ích}}}{0,3} = \\frac{320\\,000}{0,3} \\approx 1\\,066\\,667\\text{ kJ}$$\n\nĐặt $n_{\\text{iso-octane}} = 95x$ và $n_{n\\text{-heptane}} = 5x$ (mol), ta có:\n\n$$5460 \\cdot 95x + 4825 \\cdot 5x = 1\\,066\\,667 \\Rightarrow 542\\,825x = 1\\,066\\,667 \\Rightarrow x \\approx 1,965\\text{ mol}$$\n\nSố mol $\\text{CO}_2$ sinh ra (iso-octane là $\\text{C}_8\\text{H}_{18}$, $n$-heptane là $\\text{C}_7\\text{H}_{16}$):\n\n$$n_{\\text{CO}_2} = (95 \\cdot 8 + 5 \\cdot 7)x = 795 \\cdot 1,965 = 1562,175\\text{ mol}$$\n\nThể tích khí $\\text{CO}_2$ ở đkc:\n\n$$V_{\\text{CO}_2} = 1562,175 \\cdot 24,79 \\approx 38726,3\\text{ lít}$$"
+    },
+    {
+      "id": "q21",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p4",
+      "prompt": "Thiết kế của Thí nghiệm 1 và Thí nghiệm 2 khác nhau như thế nào trong quá trình lấy mẫu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Trong thí nghiệm 1, nước hồ đã được thử nghiệm, trong khi ở thí nghiệm 2 nước suối đã được thử nghiệm."
+        },
+        {
+          "id": "b",
+          "text": "Ở thí nghiệm 2, mẫu được lấy là nước hồ; ở thí nghiệm 1, mẫu được lấy là nước sinh hoạt."
+        },
+        {
+          "id": "c",
+          "text": "Ở thí nghiệm 1 chỉ có nồng độ $\\text{PO}_4^{3-}$ được thử nghiệm, trong khi ở thí nghiệm 2 chỉ có nồng độ $\\text{NO}_3^-$ được thử nghiệm."
+        },
+        {
+          "id": "d",
+          "text": "Trong thí nghiệm 2, ngoài $\\text{PO}_4^{3-}$ và $\\text{NO}_3^-$, mức độ diệp lục được thử nghiệm trong khi ở thí nghiệm 1 thì không."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "**Thí nghiệm 1** lấy mẫu từ hai dòng chảy (Trạm A, Trạm B) và chỉ đo nồng độ $\\text{NO}_3^-$ và $\\text{PO}_4^{3-}$. **Thí nghiệm 2** lấy mẫu từ hồ và đo thêm hàm lượng chất diệp lục ngoài $\\text{NO}_3^-$ và $\\text{PO}_4^{3-}$. Chọn **D**."
+    },
+    {
+      "id": "q22",
+      "type": "true_false_group",
+      "points": 1.0,
+      "passageId": "p4",
+      "prompt": "Các nhận định sau về giả thuyết của các nhà khoa học đối với quá trình phú dưỡng diễn ra tại hồ ở **Thí nghiệm 1** là **Đúng** hay **Sai**?",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Dòng chảy từ đất nông nghiệp làm tăng nồng độ $\\text{PO}_4^{3-}$ và $\\text{NO}_3^-$, đẩy nhanh quá trình phú dưỡng.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Phân bón sử dụng trên sân golf làm tăng nồng độ $\\text{PO}_4^{3-}$ và $\\text{NO}_3^-$ trong nước hồ.",
+          "correct": false
+        },
+        {
+          "id": "s3",
+          "text": "Thuốc trừ sâu và chất thải chăn nuôi vào hồ thông qua một dòng trung chuyển cản trở quá trình phú dưỡng.",
+          "correct": false
+        },
+        {
+          "id": "s4",
+          "text": "Tăng nồng độ $\\text{PO}_4^{3-}$ và $\\text{NO}_3^-$ dẫn đến sự phát triển của thực vật và tảo nhiều hơn, tăng hàm lượng chất diệp lục trong hồ.",
+          "correct": false
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "- **a) Đúng:** Đây chính là giả thuyết được kiểm tra ở Thí nghiệm 1.\n- **b) Sai:** Phân bón sử dụng trên sân golf là giả thuyết của Thí nghiệm 2, không phải Thí nghiệm 1.\n- **c) Sai:** Thuốc trừ sâu và chất thải chăn nuôi làm **tăng** (đẩy nhanh) quá trình phú dưỡng, không phải cản trở.\n- **d) Sai:** Thí nghiệm 1 không khảo sát đến hàm lượng chất diệp lục trong hồ."
+    },
+    {
+      "id": "q23",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p4",
+      "prompt": "Dựa vào kết quả của Thí nghiệm 1 và 2, tác động làm giảm nồng độ $\\text{PO}_4^{3-}$ và $\\text{NO}_3^-$ sẽ làm giảm tốc độ phú dưỡng trong hồ, **ngoại trừ** việc nào dưới đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Giảm lượng phân bón sử dụng trên sân golf gần hồ."
+        },
+        {
+          "id": "b",
+          "text": "Hạn chế sử dụng thuốc trừ sâu trên đất nông nghiệp gần hồ."
+        },
+        {
+          "id": "c",
+          "text": "Tăng số lượng trang trại quanh hồ."
+        },
+        {
+          "id": "d",
+          "text": "Lắp đặt hệ thống lọc để chuyển hướng dòng chảy từ đất nông nghiệp và sân golf cách xa hồ."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Các phương án A, B, D đều giúp giảm lượng $\\text{NO}_3^-$ và $\\text{PO}_4^{3-}$ chảy vào hồ. Ngược lại, **tăng số lượng trang trại quanh hồ** làm tăng chất thải chăn nuôi và thuốc trừ sâu, khiến quá trình phú dưỡng diễn ra nhanh hơn. Chọn **C**."
+    },
+    {
+      "id": "q24",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p4",
+      "prompt": "Theo Bảng 2, phát biểu nào sau đây là **không đúng**?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mức độ chất diệp lục tăng khi khoảng cách đến sân golf giảm đi."
+        },
+        {
+          "id": "b",
+          "text": "Nồng độ $\\text{PO}_4^{3-}$ không bị ảnh hưởng bởi việc bón phân trên sân golf."
+        },
+        {
+          "id": "c",
+          "text": "Nồng độ diệp lục tăng mạnh vào ngày hôm sau khi bón phân cho sân golf."
+        },
+        {
+          "id": "d",
+          "text": "Nồng độ $\\text{NO}_3^-$ giảm khi khoảng cách từ sân golf tăng lên."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Từ **Bảng 2**, sau khi bón phân vào sáng ngày thứ 3, nồng độ $\\text{PO}_4^{3-}$ tăng rõ rệt (ví dụ tại $0\\text{ m}$ tăng từ $46,9\\text{ mg/L}$ lên $57,0\\text{ mg/L}$, tại $100\\text{ m}$ tăng từ $30,1\\text{ mg/L}$ lên $37,9\\text{ mg/L}$). Do đó phát biểu **B** không đúng. Chọn **B**."
+    },
+    {
+      "id": "q25",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p4",
+      "prompt": "Các nhà khoa học nghi ngờ rò rỉ từ hệ thống nước thải từ các ngôi nhà quanh hồ góp phần tích tụ chất dinh dưỡng trong hồ. Để kiểm tra giả thuyết này, các nhà khoa học nên làm gì tiếp theo?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lấy mẫu nước ngầm gần hệ thống thoát nước, kiểm tra hàm lượng phosphate và nitrate."
+        },
+        {
+          "id": "b",
+          "text": "Đo hàm lượng chất diệp lục ở nhiều vị trí khác trong hồ."
+        },
+        {
+          "id": "c",
+          "text": "Kiểm tra hàm lượng chất dinh dưỡng trong nước sinh hoạt tại các ngôi nhà quanh hồ."
+        },
+        {
+          "id": "d",
+          "text": "Thu thập số liệu về hàm lượng dinh dưỡng của phân bón sử dụng cho khu dân cư."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Để kiểm tra giả thuyết rò rỉ từ hệ thống nước thải làm tăng chất dinh dưỡng trong hồ, cần trực tiếp lấy mẫu nước ngầm gần hệ thống thoát nước để đo hàm lượng $\\text{PO}_4^{3-}$ và $\\text{NO}_3^-$. Chọn **A**."
+    },
+    {
+      "id": "q26",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p4",
+      "prompt": "Nếu các nhà khoa học lấy mẫu nước hồ từ địa điểm cách sân golf $300\\text{ m}$, giá trị nào sau đây rất có thể sẽ đại diện cho mức phosphate ($\\text{PO}_4^{3-}$) trung bình tìm thấy ở đó?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$35,3\\text{ mg/L}$."
+        },
+        {
+          "id": "b",
+          "text": "$30,6\\text{ mg/L}$."
+        },
+        {
+          "id": "c",
+          "text": "$26,2\\text{ mg/L}$."
+        },
+        {
+          "id": "d",
+          "text": "$20,1\\text{ mg/L}$."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Theo **Bảng 2**, càng xa sân golf thì nồng độ $\\text{PO}_4^{3-}$ càng giảm: tại $200\\text{ m}$ nồng độ $\\text{PO}_4^{3-}$ dao động khoảng $24,2 - 25,5\\text{ mg/L}$ (trung bình $\\approx 24,9\\text{ mg/L}$). Do đó tại $300\\text{ m}$, nồng độ trung bình phải nhỏ hơn $24,9\\text{ mg/L}$, chỉ có $20,1\\text{ mg/L}$ phù hợp. Chọn **D**."
+    },
+    {
+      "id": "q27",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p5",
+      "prompt": "Nhận định sau đây là **Đúng** hay **Sai**?\n\n*\"Hầu hết nấm men và nấm mốc đều là vi sinh vật dị dưỡng và gây hại đến sức khỏe con người.\"*",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đúng."
+        },
+        {
+          "id": "b",
+          "text": "Sai."
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Theo bài đọc, tất cả nấm men và nấm mốc đều là vi sinh vật dị dưỡng, nhưng **chỉ một số** loại nấm mốc và nấm men gây hại đến sức khỏe con người (không phải hầu hết). Chọn **B**."
+    },
+    {
+      "id": "q28",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p5",
+      "prompt": "Đâu **không phải** đặc điểm của nấm men và nấm mốc?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thuộc nhóm vi sinh vật chưa có nhân hoàn chỉnh."
+        },
+        {
+          "id": "b",
+          "text": "Thuộc nhóm vi sinh vật dị dưỡng."
+        },
+        {
+          "id": "c",
+          "text": "Thuộc nhóm vi sinh vật có lớp vỏ chitin bao bọc."
+        },
+        {
+          "id": "d",
+          "text": "Sử dụng nguồn carbon hữu cơ làm nguồn năng lượng chính."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Nấm men và nấm mốc là nhóm vi sinh vật **nhân thực** (có nhân hoàn chỉnh và các bào quan khác), không phải vi sinh vật chưa có nhân hoàn chỉnh. Chọn **A**."
+    },
+    {
+      "id": "q29",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p5",
+      "prompt": "Nấm mốc **không** có đặc điểm nào sau đây?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Có thể sinh sản bằng bào tử hay khuẩn ty."
+        },
+        {
+          "id": "b",
+          "text": "Vi nấm dạng sợi có thể sinh ra chất chuyển hóa gây độc."
+        },
+        {
+          "id": "c",
+          "text": "Tế bào đơn tính phát triển bằng cách nảy chồi."
+        },
+        {
+          "id": "d",
+          "text": "Có thể gây ra tình trạng dị ứng và các vấn đề về hô hấp ở người."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Tế bào đơn tính phát triển theo kiểu nảy chồi là đặc điểm của **nấm men**, không phải của nấm mốc. Chọn **C**."
+    },
+    {
+      "id": "q30",
+      "type": "fill_in_blank",
+      "points": 1.0,
+      "passageId": "p5",
+      "prompt": "Điền từ/cụm từ thích hợp vào chỗ trống:\n\nChất độc do nấm mốc sinh ra có tên là {{0}}, hợp chất này khi có trong thức ăn sẽ không bị phá hủy bởi quá trình nấu ăn.",
+      "blanks": [
+        {
+          "index": 0,
+          "acceptedAnswers": [
+            "mycotoxin",
+            "Mycotoxin"
+          ],
+          "caseSensitive": false
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "Theo đoạn 3 của bài đọc, chất chuyển hóa độc hại do nấm mốc (và một số nấm men) sinh ra có tên gọi là **mycotoxin**."
+    },
+    {
+      "id": "q31",
+      "type": "drag_drop_blank",
+      "points": 1.0,
+      "passageId": "p5",
+      "prompt": "Hoàn thành câu sau bằng cách kéo thả các từ/cụm từ vào đúng vị trí:\n\nCon đường xâm nhập và gây bệnh của nấm mốc từ ngoài môi trường vào cơ thể người theo trình tự:\n\n{{0}} $\\rightarrow$ {{1}} $\\rightarrow$ {{2}} $\\rightarrow$ {{3}} $\\rightarrow$ {{4}} $\\rightarrow$ {{5}}",
+      "wordBank": [
+        "Các phế nang ở phổi",
+        "Đường hô hấp",
+        "Máu",
+        "Các hạch bạch huyết",
+        "Môi trường",
+        "Các cơ quan"
+      ],
+      "correctByBlank": {
+        "0": "Môi trường",
+        "1": "Đường hô hấp",
+        "2": "Các phế nang ở phổi",
+        "3": "Các hạch bạch huyết",
+        "4": "Máu",
+        "5": "Các cơ quan"
+      },
+      "partialCredit": true,
+      "explanation": "Dựa vào **Hình 2**, con đường xâm nhập và gây bệnh của nấm mốc vào cơ thể người theo trình tự: **Môi trường** $\\rightarrow$ **Đường hô hấp** $\\rightarrow$ **Các phế nang ở phổi** $\\rightarrow$ **Các hạch bạch huyết** $\\rightarrow$ **Máu** $\\rightarrow$ **Các cơ quan**."
+    },
+    {
+      "id": "q32",
+      "type": "multiple_choice",
+      "points": 1.0,
+      "passageId": "p5",
+      "prompt": "Thông tin nào dưới đây phù hợp với đặc điểm gây hại của **nấm mốc**? *(Chọn hai đáp án đúng)*",
+      "options": [
+        {
+          "id": "a",
+          "text": "Chúng sinh ra chất chuyển hóa độc hại có tên gọi là mycotoxin."
+        },
+        {
+          "id": "b",
+          "text": "Đa số bụi bẩn trong không khí là do độc tố của nấm mốc sản sinh ra."
+        },
+        {
+          "id": "c",
+          "text": "Khi ăn uống hay hít phải lượng lớn độc tố của một số nấm mốc có thể dẫn đến tình trạng dị ứng."
+        },
+        {
+          "id": "d",
+          "text": "Con người khi tiếp xúc với lượng nhỏ nấm mốc cũng có thể gặp các vấn đề về hô hấp hoặc đau nửa đầu, khó thở, mệt mỏi, ..."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "partialCredit": true,
+      "explanation": "Theo đoạn 3 của bài đọc: nấm mốc sinh ra chất chuyển hóa độc hại gọi là **mycotoxin** (**A** đúng) và khi nhiễm số lượng lớn qua ăn uống hay hít phải có thể gây dị ứng (**C** đúng). Ý B không được đề cập; ý D sai vì bài đọc nêu *số lượng lớn*, không phải lượng nhỏ."
+    },
+    {
+      "id": "q33",
+      "type": "multiple_choice",
+      "points": 1.0,
+      "passageId": "p5",
+      "prompt": "Thông tin nào dưới đây phù hợp với đặc điểm gây hại của **nấm men**? *(Chọn hai đáp án đúng)*",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nấm men gây hại có thể sinh ra chất độc mycotoxin."
+        },
+        {
+          "id": "b",
+          "text": "Khi nhiễm phải nấm men qua ăn uống hay hít thở có thể dẫn đến tình trạng dị ứng."
+        },
+        {
+          "id": "c",
+          "text": "Độc tố do nấm men sinh ra dễ bị phá hủy hoàn toàn trong quá trình nấu ăn và chế biến thực phẩm."
+        },
+        {
+          "id": "d",
+          "text": "Nấm men gây hại thường là vi nấm dạng sợi và sinh sản chủ yếu bằng bào tử."
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b"
+      ],
+      "partialCredit": true,
+      "explanation": "Theo đoạn 3, một số nấm men cũng gây hại, sinh ra **mycotoxin** (**A** đúng) và gây dị ứng khi nhiễm qua ăn uống hay hít thở (**B** đúng). Ý C sai vì mycotoxin ổn định, không bị phá hủy khi nấu ăn; ý D là đặc điểm của nấm mốc."
+    },
+    {
+      "id": "q34",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Khu sinh học (biome) nào sau đây phân bố ở vùng ôn đới?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Savan."
+        },
+        {
+          "id": "b",
+          "text": "Hoang mạc và sa mạc."
+        },
+        {
+          "id": "c",
+          "text": "Rừng Taiga."
+        },
+        {
+          "id": "d",
+          "text": "Rừng Địa Trung Hải."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Khu sinh học **Rừng Địa Trung Hải** phân bố ở vùng ôn đới (Savan ở nhiệt đới, Rừng Taiga ở cận cực/hàn đới). Chọn **D**."
+    },
+    {
+      "id": "q35",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Cá mập hổ ăn rùa biển, rùa biển ăn cỏ biển, cá đẻ trứng vào bãi cỏ biển. Nếu người thợ săn giết hầu hết cá mập hổ trong hệ sinh thái này thì điều gì sẽ xảy ra?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Có sự gia tăng của rùa biển và giảm số lượng cá."
+        },
+        {
+          "id": "b",
+          "text": "Sẽ có sự suy giảm của rùa biển và sự gia tăng của cỏ biển."
+        },
+        {
+          "id": "c",
+          "text": "Sẽ có sự suy giảm của cá và sự gia tăng của cỏ biển."
+        },
+        {
+          "id": "d",
+          "text": "Sẽ có sự gia tăng của rùa biển và sự gia tăng của cỏ biển."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Khi cá mập hổ giảm mạnh, rùa biển mất thiên địch nên tăng số lượng; rùa biển ăn nhiều cỏ biển hơn làm giảm bãi cỏ — nơi đẻ trứng của cá — dẫn đến giảm số lượng cá. Chọn **A**."
+    },
+    {
+      "id": "q36",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Cho biết loài A là sinh vật sản xuất. Trong các lưới thức ăn sau đây, lưới thức ăn ở hình nào dễ bị ảnh hưởng nhất khi loài B bị diệt vong?",
+      "imageUrl": "images/de-01-q36.png",
+      "imageCaption": "Bốn lưới thức ăn (Hình 1, Hình 2, Hình 3, Hình 4) với loài A là sinh vật sản xuất.",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hình 1."
+        },
+        {
+          "id": "b",
+          "text": "Hình 3."
+        },
+        {
+          "id": "c",
+          "text": "Hình 2."
+        },
+        {
+          "id": "d",
+          "text": "Hình 4."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Ở **Hình 2**, loài B là nguồn thức ăn duy nhất của loài C (và gián tiếp là nguồn năng lượng duy nhất của cả D và E). Khi B bị diệt vong, toàn bộ các loài C, D, E đều bị diệt vong theo. Do đó lưới thức ăn ở **Hình 2** dễ bị ảnh hưởng nhất. Chọn **C**."
+    },
+    {
+      "id": "q37",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Ở một vùng biển, năng lượng bức xạ chiếu xuống mặt nước đạt $3 \\times 10^6\\text{ kcal/m}^2\\text{/ngày}$. Tảo X chỉ đồng hóa được $3\\%$ tổng năng lượng đó. Giáp xác trong hồ khai thác được $40\\%$ năng lượng tích lũy trong tảo X, còn cá ăn giáp xác khai thác được $0,15\\%$ năng lượng của giáp xác. Hiệu suất sử dụng năng lượng của bậc dinh dưỡng cuối cùng so với tổng năng lượng ban đầu là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$0,0018\\%$."
+        },
+        {
+          "id": "b",
+          "text": "$0,008\\%$."
+        },
+        {
+          "id": "c",
+          "text": "$0,08\\%$."
+        },
+        {
+          "id": "d",
+          "text": "$0,00018\\%$."
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "- Năng lượng tảo X đồng hóa được: $3\\% \\times 3 \\times 10^6 = 9 \\times 10^4\\text{ kcal}$.\n- Năng lượng giáp xác khai thác được: $40\\% \\times 9 \\times 10^4 = 3,6 \\times 10^4\\text{ kcal}$.\n- Năng lượng cá ăn giáp xác khai thác được: $0,15\\% \\times 3,6 \\times 10^4 = 54\\text{ kcal}$.\n- Hiệu suất sử dụng năng lượng của bậc dinh dưỡng cuối cùng so với ban đầu:\n\n$$H = \\frac{54}{3 \\times 10^6} \\times 100\\% = 0,0018\\%$$\n\nChọn **A**."
+    },
+    {
+      "id": "q38",
+      "type": "true_false_group",
+      "points": 1.0,
+      "prompt": "Sơ đồ bên mô tả quá trình hình thành loài lúa mì ngày nay. Nghiên cứu sơ đồ và cho biết tính **Đúng / Sai** của các nhận định sau:",
+      "imageUrl": "images/de-01-q38.png",
+      "imageCaption": "Sơ đồ quá trình hình thành loài lúa mì hiện đại *Triticum aestivum* ($2n_A + 2n_B + 2n_C = 42$).",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Cây lai 1 và cây lai 2 đều bất thụ (không có khả năng sinh sản hữu tính).",
+          "correct": false
+        },
+        {
+          "id": "s2",
+          "text": "Quá trình hình thành loài lúa mì ngày nay do $2$ lần lai xa và $1$ lần đa bội hóa.",
+          "correct": false
+        },
+        {
+          "id": "s3",
+          "text": "Cây lai 1 và cây lai 2 có kí hiệu bộ NST lần lượt là $n_A + n_B = 14$ và $n_A + n_B + n_D = 21$.",
+          "correct": false
+        },
+        {
+          "id": "s4",
+          "text": "Lúa mì ngày nay có khả năng sinh sản hữu tính và có kiểu gene đồng hợp tất cả các cặp gene.",
+          "correct": true
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "- **a) Sai:** Sau đa bội hóa, các dạng song nhị bội (như *Triticum turgidum* $AABB$) có khả năng sinh sản hữu tính bình thường.\n- **b) Sai:** Quá trình hình thành loài lúa mì ngày nay trải qua **$2$ lần lai xa** và **$2$ lần đa bội hóa**.\n- **c) Sai:** Theo đáp án chuẩn của đề, kí hiệu bộ NST sau các bước đa bội hóa lần lượt là $2n_A + 2n_B = 28$ và $2n_A + 2n_B + 2n_C = 42$.\n- **d) Đúng:** Lúa mì hiện đại ($2n = 42$, $AABBDD$) có khả năng sinh sản hữu tính bình thường và có kiểu gene đồng hợp ở tất cả các cặp gene."
+    },
+    {
+      "id": "q39",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Một gene có chiều dài $0,408\\,\\mu\\text{m}$, gene đột biến tạo thành allele mới có khối lượng phân tử là $72 \\times 10^4\\text{ đvC}$ và giảm $1$ liên kết hydrogen. Dạng đột biến gene nào đã xảy ra?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Thêm $1$ cặp $\\text{G}-\\text{C}$."
+        },
+        {
+          "id": "b",
+          "text": "Thay thế $1$ cặp $\\text{A}-\\text{T}$ bằng $1$ cặp $\\text{G}-\\text{C}$."
+        },
+        {
+          "id": "c",
+          "text": "Thêm $1$ cặp $\\text{A}-\\text{T}$."
+        },
+        {
+          "id": "d",
+          "text": "Thay thế $1$ cặp $\\text{G}-\\text{C}$ bằng $1$ cặp $\\text{A}-\\text{T}$."
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Tổng số nucleotide của gene ban đầu:\n\n$$L = 0,408\\,\\mu\\text{m} = 4080\\text{ Å} \\Rightarrow N = \\frac{2L}{3,4} = \\frac{2 \\cdot 4080}{3,4} = 2400\\text{ nucleotide}$$\n\nTổng số nucleotide của gene sau đột biến:\n\n$$N' = \\frac{M}{300} = \\frac{72 \\times 10^4}{300} = 2400\\text{ nucleotide}$$\n\nSố nucleotide không đổi nhưng số liên kết hydrogen giảm $1$ $\\Rightarrow$ Đột biến **thay thế $1$ cặp $\\text{G}-\\text{C}$ bằng $1$ cặp $\\text{A}-\\text{T}$**. Chọn **D**."
+    },
+    {
+      "id": "q40",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Những năm gần đây, vùng Đồng bằng sông Cửu Long của nước ta thường xuyên bị nhiễm mặn do biến đổi khí hậu làm nước biển dâng. Nhằm tìm kiếm các loài thực vật phù hợp cho sản xuất, các nhà khoa học đã tiến hành các thử nghiệm trên hai loài thực vật đầm lầy (loài A và loài B) ở vùng này. Để nghiên cứu ảnh hưởng của nước biển tới hai loài này, chúng được trồng trong đầm nước mặn và đầm nước ngọt. Kết quả nghiên cứu được thể hiện ở đồ thị bên dưới.\n\nKhi nói về $2$ loài này, có bao nhiêu phát biểu sau đây **đúng**?\n\n- **I.** Loài A chịu mặn kém hơn loài B.\n- **II.** Trong cùng một độ mặn, loài B có sinh khối cao hơn loài A.\n- **III.** Trong tương lai nước biển dâng, loài A sẽ trở nên phổ biến hơn loài B.\n- **IV.** Cả $2$ loài A và B đều sinh trưởng tốt trong điều kiện nước ngọt.",
+      "imageUrl": "images/de-01-q40.png",
+      "imageCaption": "Đồ thị biểu diễn sinh khối tối đa ($\\text{g/cm}^2$) của loài A và loài B theo độ mặn (‰).",
+      "options": [
+        {
+          "id": "a",
+          "text": "$4$."
+        },
+        {
+          "id": "b",
+          "text": "$1$."
+        },
+        {
+          "id": "c",
+          "text": "$2$."
+        },
+        {
+          "id": "d",
+          "text": "$3$."
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "- **I. Sai:** Loài A chịu mặn tốt hơn loài B (trong khoảng độ mặn $60 - 80\\text{‰}$, loài A vẫn tồn tại trong khi loài B có sinh khối bằng $0$).\n- **II. Sai:** Trong cùng một độ mặn ($\\ge 0\\text{‰}$), loài B luôn có sinh khối thấp hơn loài A.\n- **III. Đúng:** Khi nước biển dâng và độ mặn tăng lên, loài A sẽ phổ biến hơn nhờ khả năng chịu mặn tốt hơn loài B.\n- **IV. Đúng:** Cả $2$ loài đều đạt sinh khối tối đa cao nhất trong điều kiện nước ngọt.\n\nCó **$2$** phát biểu đúng (III và IV). Chọn **C**."
+    }
+  ]
+}

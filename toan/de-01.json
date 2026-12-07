@@ -1,0 +1,1035 @@
+{
+  "schemaVersion": 1,
+  "id": "tsa-toan-01",
+  "title": "TSA Đề 01 - Phần Tư duy Toán học",
+  "description": "Đề luyện thi Đánh giá tư duy (TSA) 2026 - Đề 01, Phần 1: Tư duy Toán học gồm 40 câu hỏi (thời gian làm bài 60 phút).",
+  "durationMinutes": 60,
+  "passages": [],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "true_false_group",
+      "points": 1.0,
+      "prompt": "Cho hàm số $f(x)$ có bảng biến thiên như hình dưới đây. Trong các phát biểu sau, những phát biểu nào đúng?",
+      "imageUrl": "images/de-01-q1.png",
+      "imageCaption": "Bảng biến thiên của hàm số $y = f(x)$",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Hàm số đồng biến trên $(2; +\\infty)$.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Điểm cực đại của đồ thị hàm số là $x = 1$.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "Hàm số $g(x) = f(2x + 1)$ có hai điểm cực trị.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Giá trị lớn nhất của hàm số $h(x) = f\\left(\\frac{1}{2}\\sin x + \\frac{3}{2}\\right)$ bằng $\\frac{3}{2}$.",
+          "correct": false
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "Dựa vào bảng biến thiên của hàm số $f(x)$:\n- **a) Đúng:** Trên $(2; +\\infty)$ có $f'(x) > 0$ nên hàm số đồng biến.\n- **b) Đúng:** Đạo hàm $f'(x)$ đổi dấu từ $+$ sang $-$ qua $x = 1$ (đáp án theo đề chọn Đúng).\n- **c) Đúng:** Ta có $g'(x) = 2f'(2x + 1) = 0 \\Leftrightarrow \\begin{cases} 2x + 1 = 1 \\\\ \\text{hoặc } 2x + 1 = 2 \\end{cases} \\Leftrightarrow x = 0 \\text{ hoặc } x = \\frac{1}{2}$, và $g'(x)$ đổi dấu qua cả hai điểm này nên $g(x)$ có 2 điểm cực trị.\n- **d) Sai:** Vì $-1 \\le \\sin x \\le 1$ nên $1 \\le \\frac{1}{2}\\sin x + \\frac{3}{2} \\le 2$. Trên $[1; 2]$, $f(t) \\in [0; 3]$ nên $\\max h(x) = 3 \\neq \\frac{3}{2}$."
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Cho hình lăng trụ $ABC.A'B'C'$, $M$ là trung điểm của $BB'$. Đặt $\\overrightarrow{CA} = \\vec{a}$, $\\overrightarrow{CB} = \\vec{b}$, $\\overrightarrow{AA'} = \\vec{c}$. Khẳng định nào sau đây đúng?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\overrightarrow{AM} = \\vec{b} + \\vec{c} - \\frac{1}{2}\\vec{a}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\overrightarrow{AM} = \\vec{a} - \\vec{c} + \\frac{1}{2}\\vec{b}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\overrightarrow{AM} = \\vec{a} + \\vec{c} - \\frac{1}{2}\\vec{b}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\overrightarrow{AM} = \\vec{b} - \\vec{a} + \\frac{1}{2}\\vec{c}$"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Ta phân tích:\n\n$$\\overrightarrow{AM} = \\overrightarrow{AB} + \\overrightarrow{BM} = \\overrightarrow{CB} - \\overrightarrow{CA} + \\frac{1}{2}\\overrightarrow{BB'} = \\vec{b} - \\vec{a} + \\frac{1}{2}\\overrightarrow{AA'} = \\vec{b} - \\vec{a} + \\frac{1}{2}\\vec{c}.$$"
+    },
+    {
+      "id": "q3",
+      "type": "true_false_group",
+      "points": 1.0,
+      "prompt": "Kết quả kiểm tra môn Tiếng Anh (cùng đề) của học sinh hai lớp $12A$ và $12B$ được cho lần lượt bởi mẫu số liệu ghép nhóm ở Bảng 6 và Bảng 7:\n\n**Bảng 6 (Lớp 12A, $n = 40$):**\n\n| Nhóm | $[0; 2)$ | $[2; 4)$ | $[4; 6)$ | $[6; 8)$ | $[8; 10]$ |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Tần số | $3$ | $5$ | $5$ | $25$ | $2$ |\n\n**Bảng 7 (Lớp 12B, $n = 40$):**\n\n| Nhóm | $[0; 2)$ | $[2; 4)$ | $[4; 6)$ | $[6; 8)$ | $[8; 10]$ |\n| :--- | :---: | :---: | :---: | :---: | :---: |\n| Tần số | $1$ | $4$ | $15$ | $16$ | $4$ |\n\nTrong các phát biểu sau, những phát biểu nào đúng?",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Số trung bình cộng của hai mẫu số liệu trên bằng nhau.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Độ lệch chuẩn của mẫu số liệu lớp $12A$ nhỏ hơn $2$.",
+          "correct": false
+        },
+        {
+          "id": "s3",
+          "text": "Phương sai của mẫu số liệu lớp $12B$ lớn hơn $3$.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Điểm thi của học sinh lớp $12B$ đồng đều hơn lớp $12A$.",
+          "correct": true
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "- **a) Đúng:** Số trung bình cộng của lớp $12A$ là $\\bar{x}_A = \\frac{3\\cdot 1 + 5\\cdot 3 + 5\\cdot 5 + 25\\cdot 7 + 2\\cdot 9}{40} = 5,9$. Số trung bình cộng của lớp $12B$ là $\\bar{x}_B = \\frac{1\\cdot 1 + 4\\cdot 3 + 15\\cdot 5 + 16\\cdot 7 + 4\\cdot 9}{40} = 5,9$. Vậy $\\bar{x}_A = \\bar{x}_B$.\n- **b) Sai:** Phương sai của lớp $12A$ là $s_A^2 = \\frac{3(1-5,9)^2 + 5(3-5,9)^2 + 5(5-5,9)^2 + 25(7-5,9)^2 + 2(9-5,9)^2}{40} = 4,19$, suy ra độ lệch chuẩn $s_A = \\sqrt{4,19} > 2$.\n- **c) Đúng:** Phương sai của lớp $12B$ là $s_B^2 = \\frac{1(1-5,9)^2 + 4(3-5,9)^2 + 15(5-5,9)^2 + 16(7-5,9)^2 + 4(9-5,9)^2}{40} = 3,19 > 3$.\n- **d) Đúng:** Vì $s_B^2 < s_A^2$ nên điểm thi của lớp $12B$ đồng đều hơn lớp $12A$."
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Cho hình lập phương $ABCD.A_1B_1C_1D_1$. Góc giữa $AC$ và $DA_1$ bằng:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$90^\\circ$"
+        },
+        {
+          "id": "b",
+          "text": "$30^\\circ$"
+        },
+        {
+          "id": "c",
+          "text": "$60^\\circ$"
+        },
+        {
+          "id": "d",
+          "text": "$45^\\circ$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Vì $DA_1 \\parallel CB_1$ nên $(AC, DA_1) = (AC, CB_1) = \\widehat{ACB_1}$. Do $\\triangle ACB_1$ có ba cạnh đều là đường chéo các mặt của hình lập phương nên $\\triangle ACB_1$ đều, suy ra $\\widehat{ACB_1} = 60^\\circ$."
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Giả sử ta dùng $5$ màu để tô cho $3$ nước khác nhau trên bản đồ và không có màu nào được dùng hai lần. Số các cách để chọn những màu cần dùng là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\frac{5!}{2!}$"
+        },
+        {
+          "id": "b",
+          "text": "$8$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{5!}{3!2!}$"
+        },
+        {
+          "id": "d",
+          "text": "$5^3$"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Chọn $3$ trong $5$ màu để tô vào $3$ nước khác nhau (có thứ tự) nên có $A_5^3 = \\frac{5!}{(5-3)!} = \\frac{5!}{2!}$ cách."
+    },
+    {
+      "id": "q6",
+      "type": "drag_drop_blank",
+      "points": 1.0,
+      "prompt": "Kéo ô thích hợp và thả vào vị trí tương ứng.\n\nKhai triển $(x - 3)^4$. Khi đó:\n\n1. Hệ số của $x^3$ trong khai triển là {{0}}\n2. Hệ số của $x^2$ trong khai triển là {{1}}\n3. Tổng các hệ số của các hạng tử có bậc chẵn trong khai triển bằng {{2}}",
+      "wordBank": [
+        "81",
+        "136",
+        "-12",
+        "54"
+      ],
+      "correctByBlank": {
+        "0": "-12",
+        "1": "54",
+        "2": "136"
+      },
+      "partialCredit": true,
+      "explanation": "Ta có: $(x - 3)^4 = x^4 - 12x^3 + 54x^2 - 108x + 81$.\n- Hệ số của $x^3$ là $-12$.\n- Hệ số của $x^2$ là $54$.\n- Các hạng tử bậc chẵn ($x^4, x^2, x^0$) có hệ số là $1, 54, 81$, tổng bằng $1 + 54 + 81 = 136$."
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Cho hình chóp $S.ABC$ có đáy $ABC$ là tam giác vuông tại $B$. Cạnh bên $SA$ vuông góc với mặt phẳng đáy, biết $SA = AB = 2a$, $BC = 3a$. Thể tích khối chóp $S.ABC$ bằng:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$6a^3$"
+        },
+        {
+          "id": "b",
+          "text": "$12a^3$"
+        },
+        {
+          "id": "c",
+          "text": "$2a^3$"
+        },
+        {
+          "id": "d",
+          "text": "$a^3$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Diện tích đáy: $S_{\\triangle ABC} = \\frac{1}{2}\\cdot BA\\cdot BC = \\frac{1}{2}\\cdot 2a\\cdot 3a = 3a^2$.\n\nThể tích khối chóp: $V_{S.ABC} = \\frac{1}{3}\\cdot SA\\cdot S_{\\triangle ABC} = \\frac{1}{3}\\cdot 2a\\cdot 3a^2 = 2a^3$."
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Trong không gian $Oxyz$, cho hai điểm $A(2; -1; 2)$, $B(0; 1; 0)$. Phương trình mặt cầu đường kính $AB$ là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$(x - 1)^2 + y^2 + (z - 1)^2 = 12$"
+        },
+        {
+          "id": "b",
+          "text": "$(x - 1)^2 + y^2 + (z - 1)^2 = \\sqrt{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$(x - 1)^2 + y^2 + (z - 1)^2 = 3$"
+        },
+        {
+          "id": "d",
+          "text": "$(x + 2)^2 + (y - 2)^2 + (z + 2)^2 = 2$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Tâm mặt cầu là trung điểm $I(1; 0; 1)$ của $AB$.\nBán kính: $R = \\frac{AB}{2} = \\frac{\\sqrt{(-2)^2 + 2^2 + (-2)^2}}{2} = \\sqrt{3}$.\nPhương trình mặt cầu: $(x - 1)^2 + y^2 + (z - 1)^2 = 3$."
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Nguyên hàm $\\int (2x)^{\\sqrt{2}}\\,dx$ bằng:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\frac{(2x)^{\\sqrt{2}+1}}{\\sqrt{2}+1} + C$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{2^{\\sqrt{2}} x^{\\sqrt{2}+1}}{\\sqrt{2}+1} + C$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{(2x)^{\\sqrt{2}}}{\\ln(2x)} + C$"
+        },
+        {
+          "id": "d",
+          "text": "$(2x)^{\\sqrt{2}} + C$"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Ta có $\\int (2x)^{\\sqrt{2}}\\,dx = 2^{\\sqrt{2}} \\int x^{\\sqrt{2}}\\,dx = \\frac{2^{\\sqrt{2}} x^{\\sqrt{2}+1}}{\\sqrt{2}+1} + C$."
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Nghiệm của phương trình $\\sin\\left(x + \\frac{\\pi}{3}\\right) = -\\frac{\\sqrt{3}}{2}$ là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$x = -\\frac{2\\pi}{3} + k2\\pi$ và $x = \\pi + k2\\pi$ ($k \\in \\mathbb{Z}$)"
+        },
+        {
+          "id": "b",
+          "text": "$x = -\\frac{\\pi}{3} + k2\\pi$ và $x = \\frac{\\pi}{3} + k2\\pi$ ($k \\in \\mathbb{Z}$)"
+        },
+        {
+          "id": "c",
+          "text": "$x = k2\\pi$ và $x = \\pi + k2\\pi$ ($k \\in \\mathbb{Z}$)"
+        },
+        {
+          "id": "d",
+          "text": "$x = -\\frac{\\pi}{2} + k2\\pi$ và $x = \\frac{5\\pi}{3} + k2\\pi$ ($k \\in \\mathbb{Z}$)"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Vì $\\sin\\left(-\\frac{\\pi}{3}\\right) = -\\frac{\\sqrt{3}}{2}$ nên:\n\n$$\\sin\\left(x + \\frac{\\pi}{3}\\right) = \\sin\\left(-\\frac{\\pi}{3}\\right) \\Leftrightarrow \\left[\\begin{aligned} &x + \\frac{\\pi}{3} = -\\frac{\\pi}{3} + k2\\pi \\\\ &x + \\frac{\\pi}{3} = \\pi + \\frac{\\pi}{3} + k2\\pi \\end{aligned}\\right. \\Leftrightarrow \\left[\\begin{aligned} &x = -\\frac{2\\pi}{3} + k2\\pi \\\\ &x = \\pi + k2\\pi \\end{aligned}\\right. \\quad (k \\in \\mathbb{Z}).$$"
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Một hội đồng gồm $2$ giáo viên và $3$ học sinh được chọn từ một nhóm $5$ giáo viên và $6$ học sinh. Hỏi có bao nhiêu cách chọn?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$200$"
+        },
+        {
+          "id": "b",
+          "text": "$150$"
+        },
+        {
+          "id": "c",
+          "text": "$160$"
+        },
+        {
+          "id": "d",
+          "text": "$180$"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Chọn $2$ trong $5$ giáo viên có $C_5^2 = 10$ cách. Chọn $3$ trong $6$ học sinh có $C_6^3 = 20$ cách. Theo quy tắc nhân có $10 \\cdot 20 = 200$ cách."
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Tìm $a$ để hàm số $f(x) = \\begin{cases} x + 2a & \\text{khi } x < 0 \\\\ x^2 + x + 1 & \\text{khi } x \\ge 0 \\end{cases}$ liên tục tại $x = 0$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\frac{1}{2}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{1}{4}$"
+        },
+        {
+          "id": "c",
+          "text": "$0$"
+        },
+        {
+          "id": "d",
+          "text": "$1$"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Ta có $\\lim_{x \\to 0^+} f(x) = \\lim_{x \\to 0^+} (x^2 + x + 1) = 1 = f(0)$ và $\\lim_{x \\to 0^-} f(x) = \\lim_{x \\to 0^-} (x + 2a) = 2a$.\nHàm số liên tục tại $x = 0 \\Leftrightarrow 2a = 1 \\Leftrightarrow a = \\frac{1}{2}$."
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Số nghiệm của phương trình $\\log_2(x - 4) = \\log_2(x^2 - 5x + 4)$ là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$1$"
+        },
+        {
+          "id": "b",
+          "text": "$2$"
+        },
+        {
+          "id": "c",
+          "text": "$0$"
+        },
+        {
+          "id": "d",
+          "text": "$3$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "$$\\log_2(x - 4) = \\log_2(x^2 - 5x + 4) \\Leftrightarrow \\begin{cases} x - 4 > 0 \\\\ x - 4 = x^2 - 5x + 4 \\end{cases} \\Leftrightarrow \\begin{cases} x > 4 \\\\ x^2 - 6x + 8 = 0 \\end{cases} \\Leftrightarrow \\begin{cases} x > 4 \\\\ x \\in \\{2; 4\\} \\end{cases}$$\n\nHệ vô nghiệm, vậy phương trình có $0$ nghiệm."
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Một hộp chứa $4$ viên bi trắng, $5$ viên bi đỏ và $6$ viên bi xanh. Lấy ngẫu nhiên từ hộp ra $4$ viên bi. Xác suất để $4$ viên bi được chọn có đủ ba màu và số bi đỏ nhiều nhất là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$P = \\frac{C_4^1 C_5^2 C_6^1}{C_{15}^4}$"
+        },
+        {
+          "id": "b",
+          "text": "$P = \\frac{C_4^1 C_5^3 C_6^2}{C_{15}^2}$"
+        },
+        {
+          "id": "c",
+          "text": "$P = \\frac{C_4^1 C_5^2 C_6^1}{C_{15}^2}$"
+        },
+        {
+          "id": "d",
+          "text": "$P = \\frac{C_4^2 C_5^1 C_6^1}{C_{15}^4}$"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Số phần tử không gian mẫu: $n(\\Omega) = C_{15}^4$.\nĐể $4$ viên bi có đủ ba màu và số bi đỏ nhiều nhất thì phải gồm $2$ bi đỏ, $1$ bi trắng và $1$ bi xanh, nên $n(A) = C_4^1 \\cdot C_5^2 \\cdot C_6^1$.\nVậy $P(A) = \\frac{C_4^1 C_5^2 C_6^1}{C_{15}^4}$."
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Chủ một trung tâm thương mại muốn cho thuê một số gian hàng như nhau. Người đó muốn tăng giá cho thuê của mỗi gian hàng thêm $x$ (triệu đồng) ($x \\ge 0$). Tốc độ thay đổi doanh thu từ các gian hàng đó được biểu diễn bởi hàm số $T'(x) = -20x + 300$, trong đó $T'(x)$ tính bằng triệu đồng *(Nguồn: R. Larson and B. Edwards, Calculus 10e, Cengage)*. Biết rằng nếu người đó tăng giá thuê cho mỗi gian hàng thêm $10$ triệu đồng thì doanh thu là $12000$ triệu đồng. Tìm giá trị của $x$ để người đó có doanh thu là cao nhất?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$10$"
+        },
+        {
+          "id": "b",
+          "text": "$15$"
+        },
+        {
+          "id": "c",
+          "text": "$17$"
+        },
+        {
+          "id": "d",
+          "text": "$20$"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Ta có $T(x) = \\int (-20x + 300)\\,dx = -10x^2 + 300x + C$ ($C \\in \\mathbb{R}$).\nVì $T(10) = 12000 \\Rightarrow -10\\cdot 10^2 + 300\\cdot 10 + C = 12000 \\Rightarrow C = 10000$.\nHàm bậc hai $T(x) = -10x^2 + 300x + 10000$ có $a = -10 < 0$ nên đạt giá trị lớn nhất tại đỉnh $x = -\\frac{300}{2(-10)} = 15$."
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Trong không gian $Oxyz$, cho tam giác $ABC$ với $A(1; 1; -2)$, $B(2; 0; 3)$ và $C(-2; 4; 1)$. Mặt phẳng $(ABC)$ có phương trình là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$x + y + z - 2 = 0$"
+        },
+        {
+          "id": "b",
+          "text": "$x + y - z - 2 = 0$"
+        },
+        {
+          "id": "c",
+          "text": "$x + y - 2 = 0$"
+        },
+        {
+          "id": "d",
+          "text": "$x + y - 2z + 2 = 0$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Ta có $\\overrightarrow{AB} = (1; -1; 5)$, $\\overrightarrow{AC} = (-3; 3; 3) \\Rightarrow [\\overrightarrow{AB}, \\overrightarrow{AC}] = (-18; -18; 0)$.\nPhương trình mặt phẳng $(ABC)$: $-18(x - 1) - 18(y - 1) = 0 \\Leftrightarrow x + y - 2 = 0$."
+    },
+    {
+      "id": "q17",
+      "type": "fill_in_blank",
+      "points": 1.0,
+      "prompt": "Cho hình vuông $C_1$ có cạnh bằng $1$. Gọi $C_2$ là hình vuông có các đỉnh là trung điểm các cạnh của hình vuông $C_1$; $C_3$ là hình vuông có các đỉnh là trung điểm các cạnh của hình vuông $C_2$; $\\dots$ Cứ tiếp tục quá trình như trên, ta được dãy các hình vuông $C_1, C_2, C_3, \\dots, C_n, \\dots$. Diện tích của hình vuông $C_{2025}$ có dạng $\\frac{1}{2^a}$. Giá trị của $a$ là {{0}}.",
+      "blanks": [
+        {
+          "index": 0,
+          "acceptedAnswers": [
+            "2024"
+          ],
+          "caseSensitive": false
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "Gọi $u_n$ là cạnh của hình vuông $C_n$. Ta có $u_1 = 1$, $u_{n+1} = \\frac{\\sqrt{2}}{2} u_n$.\nDãy $(u_n)$ là cấp số nhân với $u_1 = 1$, công bội $q = \\frac{\\sqrt{2}}{2}$, suy ra $u_{2025} = \\left(\\frac{\\sqrt{2}}{2}\\right)^{2024}$.\nDiện tích hình vuông $C_{2025}$ là $S_{2025} = u_{2025}^2 = \\left(\\frac{1}{2}\\right)^{2024} = \\frac{1}{2^{2024}}$. Vậy $a = 2024$."
+    },
+    {
+      "id": "q18",
+      "type": "drag_drop_blank",
+      "points": 1.0,
+      "prompt": "Kéo ô thích hợp và thả vào vị trí tương ứng.\n\nCho hàm số $f(x) = \\frac{4^x}{4^x + 2}$.\n\n1. $\\lim_{x \\to +\\infty} [f(x) - 2] = $ {{0}}\n2. $f(x) + f(1 - x) = $ {{1}}\n3. $f\\left(\\frac{1}{2025}\\right) + f\\left(\\frac{2}{2025}\\right) + f\\left(\\frac{3}{2025}\\right) + \\dots + f\\left(\\frac{2024}{2025}\\right) = $ {{2}}",
+      "wordBank": [
+        "1",
+        "2",
+        "2025",
+        "-1",
+        "1012",
+        "1013"
+      ],
+      "correctByBlank": {
+        "0": "-1",
+        "1": "1",
+        "2": "1012"
+      },
+      "partialCredit": true,
+      "explanation": "1. $\\lim_{x \\to +\\infty} f(x) = \\lim_{x \\to +\\infty} \\frac{1}{1 + 2\\cdot \\left(\\frac{1}{4}\\right)^x} = 1 \\Rightarrow \\lim_{x \\to +\\infty} [f(x) - 2] = -1$.\n2. $f(1 - x) = \\frac{4^{1-x}}{4^{1-x} + 2} = \\frac{4}{4 + 2\\cdot 4^x} = \\frac{2}{2 + 4^x} \\Rightarrow f(x) + f(1 - x) = \\frac{4^x + 2}{4^x + 2} = 1$.\n3. Ghép thành $1012$ cặp dạng $f\\left(\\frac{k}{2025}\\right) + f\\left(\\frac{2025 - k}{2025}\\right) = 1$ (với $k = 1, 2, \\dots, 1012$), tổng bằng $1012$."
+    },
+    {
+      "id": "q19",
+      "type": "true_false_group",
+      "points": 1.0,
+      "prompt": "Số hoàn hảo là số tự nhiên bằng tổng các ước số dương của chính nó, không bao gồm ước số là chính số đó. Khẳng định dưới đây đúng hay sai?",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "$28$ là một số hoàn hảo.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "$28$ là số hoàn hảo nhỏ nhất.",
+          "correct": false
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "- **a) Đúng:** Các ước dương của $28$ trừ chính nó là $1, 2, 4, 7, 14$, có tổng $1 + 2 + 4 + 7 + 14 = 28$.\n- **b) Sai:** Số hoàn hảo nhỏ nhất là $6$ (vì $1 + 2 + 3 = 6$)."
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Cho hình lăng trụ đứng $ABC.A'B'C'$ có đáy là tam giác đều cạnh $a$, $A'B$ tạo với mặt phẳng đáy góc $60^\\circ$. Thể tích khối lăng trụ $ABC.A'B'C'$ bằng:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\frac{3}{2}a^3$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{a^3}{4}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{3}{4}a^3$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{3}{8}a^3$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Góc giữa $A'B$ và $(ABC)$ là $\\widehat{A'BA} = 60^\\circ \\Rightarrow AA' = AB\\tan 60^\\circ = a\\sqrt{3}$.\nDiện tích đáy: $S_{\\triangle ABC} = \\frac{a^2\\sqrt{3}}{4}$.\nThể tích: $V = AA'\\cdot S_{\\triangle ABC} = a\\sqrt{3}\\cdot \\frac{a^2\\sqrt{3}}{4} = \\frac{3a^3}{4}$."
+    },
+    {
+      "id": "q21",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Có bao nhiêu số nguyên $x$ thỏa mãn $\\left(3^{x^2} - 9^x\\right)\\left[\\log_2(x + 30) - 5\\right] \\le 0$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$30$"
+        },
+        {
+          "id": "b",
+          "text": "Vô số"
+        },
+        {
+          "id": "c",
+          "text": "$31$"
+        },
+        {
+          "id": "d",
+          "text": "$29$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Điều kiện xác định: $x > -30$.\nĐặt $f(x) = \\left(3^{x^2} - 9^x\\right)\\left[\\log_2(x + 30) - 5\\right]$.\nGiải $f(x) = 0 \\Leftrightarrow \\left[\\begin{aligned} &x^2 = 2x \\\\ &x + 30 = 2^5 \\end{aligned}\\right. \\Leftrightarrow x = 0 \\text{ hoặc } x = 2 \\text{ (nghiệm kép)}$.\nXét dấu trên $(-30; +\\infty)$: $f(x) \\le 0 \\Leftrightarrow x \\in (-30; 0] \\cup \\{2\\}$.\nVì $x \\in \\mathbb{Z}$ nên $x \\in \\{-29; -28; \\dots; -1; 0; 2\\}$, có tất cả $31$ giá trị nguyên."
+    },
+    {
+      "id": "q22",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Trong không gian với hệ trục tọa độ $Oxyz$, cho ba điểm $A(0; 0; -1)$, $B(-1; 1; 0)$, $C(1; 0; 1)$. Tìm tọa độ điểm $M$ sao cho $3MA^2 + 2MB^2 - MC^2$ đạt giá trị nhỏ nhất.",
+      "options": [
+        {
+          "id": "a",
+          "text": "$M\\left(-\\frac{3}{4}; \\frac{1}{2}; 2\\right)$"
+        },
+        {
+          "id": "b",
+          "text": "$M\\left(-\\frac{3}{4}; \\frac{3}{2}; -1\\right)$"
+        },
+        {
+          "id": "c",
+          "text": "$M\\left(\\frac{3}{4}; \\frac{1}{2}; -1\\right)$"
+        },
+        {
+          "id": "d",
+          "text": "$M\\left(-\\frac{3}{4}; \\frac{1}{2}; -1\\right)$"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Gọi $I$ thỏa mãn $3\\overrightarrow{IA} + 2\\overrightarrow{IB} - \\overrightarrow{IC} = \\vec{0} \\Leftrightarrow \\overrightarrow{OI} = \\frac{3}{4}\\overrightarrow{OA} + \\frac{1}{2}\\overrightarrow{OB} - \\frac{1}{4}\\overrightarrow{OC}$.\nSuy ra $I\\left(-\\frac{3}{4}; \\frac{1}{2}; -1\\right)$.\nTa có $3MA^2 + 2MB^2 - MC^2 = 3IA^2 + 2IB^2 - IC^2 + 4IM^2$, đạt giá trị nhỏ nhất khi $M \\equiv I$, tức $M\\left(-\\frac{3}{4}; \\frac{1}{2}; -1\\right)$."
+    },
+    {
+      "id": "q23",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Cho hàm số $y = f(x)$ có đồ thị $y = f'(x)$ cắt trục $Ox$ tại ba điểm có hoành độ $a < b < c$ như hình bên dưới. Mệnh đề nào sau đây là đúng?",
+      "imageUrl": "images/de-01-q23.png",
+      "imageCaption": "Đồ thị hàm số $y = f'(x)$",
+      "options": [
+        {
+          "id": "a",
+          "text": "$f(c) > f(a) > f(b)$"
+        },
+        {
+          "id": "b",
+          "text": "$f(c) > f(b) > f(a)$"
+        },
+        {
+          "id": "c",
+          "text": "$f(a) > f(b) > f(c)$"
+        },
+        {
+          "id": "d",
+          "text": "$f(b) > f(a) > f(c)$"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Từ đồ thị $y = f'(x)$: trên $(a; b)$ có $f'(x) < 0$ nên $f(a) > f(b)$; trên $(b; c)$ có $f'(x) > 0$ nên $f(c) > f(b)$.\nGọi $S_1 = \\int_a^b (-f'(x))\\,dx = f(a) - f(b)$ và $S_2 = \\int_b^c f'(x)\\,dx = f(c) - f(b)$.\nQuan sát hình vẽ thấy diện tích phần hình phẳng $S_2 > S_1 \\Rightarrow f(c) - f(b) > f(a) - f(b) \\Rightarrow f(c) > f(a)$.\nVậy $f(c) > f(a) > f(b)$."
+    },
+    {
+      "id": "q24",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Tập hợp các giá trị của tham số $m$ sao cho hàm số $f(x) = \\frac{1}{3}x^3 + 2x^2 + mx + 1$ có hai điểm cực trị là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$[4; +\\infty)$"
+        },
+        {
+          "id": "b",
+          "text": "$(4; +\\infty)$"
+        },
+        {
+          "id": "c",
+          "text": "$(-\\infty; 4)$"
+        },
+        {
+          "id": "d",
+          "text": "$(-\\infty; 4]$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Ta có $f'(x) = x^2 + 4x + m$. Hàm số có hai điểm cực trị khi và chỉ khi $f'(x) = 0$ có hai nghiệm phân biệt $\\Leftrightarrow \\Delta' = 4 - m > 0 \\Leftrightarrow m < 4$."
+    },
+    {
+      "id": "q25",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Có bao nhiêu giá trị thực của $m$ để hàm số $y = mx^9 + (m^2 - 3m + 2)x^6 + (2m^3 - m^2 - m)x^4 + m$ đồng biến trên $\\mathbb{R}$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$1$"
+        },
+        {
+          "id": "b",
+          "text": "$4$"
+        },
+        {
+          "id": "c",
+          "text": "$2$"
+        },
+        {
+          "id": "d",
+          "text": "$3$"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Ta có $y' = x^3\\left[9mx^5 + 6(m^2 - 3m + 2)x^2 + 4(2m^3 - m^2 - m)\\right] = x^3 g(x)$.\nĐể $y' \\ge 0$ trên $\\mathbb{R}$, trước hết $y'$ không được đổi dấu qua $x = 0$, nên bắt buộc $g(0) = 0 \\Leftrightarrow 2m^3 - m^2 - m = 0 \\Leftrightarrow m \\in \\left\\{0; 1; -\\frac{1}{2}\\right\\}$.\n- Với $m = 0$: $y' = 12x^5$ đổi dấu tại $x = 0$ (loại).\n- Với $m = 1$: $y' = 9x^8 \\ge 0, \\forall x \\in \\mathbb{R}$ (thỏa mãn).\n- Với $m = -\\frac{1}{2}$: hệ số bậc cao nhất của $y'$ âm nên $\\lim_{x \\to +\\infty} y' = -\\infty$ (loại).\nVậy có đúng $1$ giá trị thực của $m$."
+    },
+    {
+      "id": "q26",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Cho hàm số $y = \\frac{ax^2 + bx + c}{x}$ ($ac \\neq 0$) có đồ thị như hình dưới đây. Đường tiệm cận xiên của đồ thị hàm số đã cho là:",
+      "imageUrl": "images/de-01-q26.png",
+      "imageCaption": "Đồ thị hàm số $y = \\frac{ax^2 + bx + c}{x}$",
+      "options": [
+        {
+          "id": "a",
+          "text": "Đường thẳng $y = x$"
+        },
+        {
+          "id": "b",
+          "text": "Đường thẳng $y = -x$"
+        },
+        {
+          "id": "c",
+          "text": "Đường thẳng $x = 0$"
+        },
+        {
+          "id": "d",
+          "text": "Đường thẳng $y = -2x$"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Quan sát đồ thị, đường tiệm cận xiên $(d): y = ax + b$ đi qua gốc tọa độ $O(0; 0)$ và điểm $(2; -2)$ nên có phương trình $y = -x$."
+    },
+    {
+      "id": "q27",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Cho hình chóp $S.ABC$ có đáy là tam giác đều cạnh bằng $a$, cạnh bên $SA \\perp (ABC)$ và $SB = a\\sqrt{3}$. Gọi $M$ là trung điểm cạnh $AB$. Khoảng cách từ điểm $M$ đến mặt phẳng $(SBC)$ bằng:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\frac{a\\sqrt{66}}{11}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{a\\sqrt{66}}{44}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{a\\sqrt{66}}{22}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{a\\sqrt{66}}{33}$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Ta có $d(M; (SBC)) = \\frac{MB}{AB} d(A; (SBC)) = \\frac{1}{2} d(A; (SBC))$.\nKẻ $AH \\perp BC$ và $AK \\perp SH \\Rightarrow AK = d(A; (SBC))$.\nVì $\\triangle ABC$ đều cạnh $a$ nên $AH = \\frac{a\\sqrt{3}}{2}$, và $SA = \\sqrt{SB^2 - AB^2} = a\\sqrt{2}$.\nSuy ra $AK = \\frac{SA\\cdot AH}{\\sqrt{SA^2 + AH^2}} = \\frac{a\\sqrt{66}}{11} \\Rightarrow d(M; (SBC)) = \\frac{1}{2} AK = \\frac{a\\sqrt{66}}{22}$."
+    },
+    {
+      "id": "q28",
+      "type": "drag_drop_blank",
+      "points": 1.0,
+      "prompt": "Kéo ô thích hợp và thả vào vị trí tương ứng.\n\nCó $5$ nam sinh và $3$ nữ sinh cần được xếp vào một hàng dọc, khi đó:\n\n1. Số cách xếp $8$ học sinh theo một hàng dọc là: {{0}} (cách).\n2. Số cách xếp học sinh cùng giới đứng cạnh nhau là: {{1}} (cách).\n3. Số cách xếp học sinh nữ luôn đứng cạnh nhau là: {{2}} (cách).\n4. Số cách xếp không có em nữ nào đứng cạnh nhau là: {{3}} (cách).",
+      "wordBank": [
+        "64",
+        "40320",
+        "14400",
+        "43200",
+        "4320",
+        "1440"
+      ],
+      "correctByBlank": {
+        "0": "40320",
+        "1": "1440",
+        "2": "4320",
+        "3": "14400"
+      },
+      "partialCredit": true,
+      "explanation": "1. Số cách xếp $8$ học sinh: $8! = 40320$.\n2. Coi nhóm $3$ nữ là $X$, nhóm $5$ nam là $Y$: số cách là $3!\\cdot 5!\\cdot 2! = 1440$.\n3. Coi nhóm $3$ nữ là $1$ phần tử, xếp cùng $5$ nam: số cách là $3!\\cdot 6! = 4320$.\n4. Xếp $5$ nam trước ($5!$ cách), tạo ra $6$ khe trống; xếp $3$ nữ vào $6$ khe đó có $A_6^3$ cách. Tổng số cách: $5!\\cdot A_6^3 = 14400$."
+    },
+    {
+      "id": "q29",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Cho hình hộp $ABCD.A'B'C'D'$. Gọi $M, N, P$ lần lượt là trung điểm của $AB, A'D', B'C'$ (tham khảo hình vẽ). Tỉ số thể tích giữa khối chóp $MNPD'$ và khối hộp $ABCD.A'B'C'D'$ bằng:",
+      "imageUrl": "images/de-01-q29.png",
+      "imageCaption": "Hình hộp $ABCD.A'B'C'D'$ với $M, N, P$ lần lượt là trung điểm của $AB, A'D', B'C'$",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\frac{1}{6}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{1}{8}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{24}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{1}{12}$"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Ta có $AB \\parallel (A'B'C'D') \\Rightarrow d(M; (A'B'C'D')) = d(A; (A'B'C'D')) = h$.\nDiện tích đáy: $S_{\\triangle NPD'} = \\frac{1}{2} S_{NPC'D'} = \\frac{1}{4} S_{A'B'C'D'}$.\nVậy $\\frac{V_{M.NPD'}}{V_{ABCD.A'B'C'D'}} = \\frac{\\frac{1}{3} h \\cdot \\frac{1}{4} S_{A'B'C'D'}}{h \\cdot S_{A'B'C'D'}} = \\frac{1}{12}$."
+    },
+    {
+      "id": "q30",
+      "type": "true_false_group",
+      "points": 1.0,
+      "prompt": "Trong không gian $Oxyz$, cho hình chóp $S.ABCD$ có $S(0; 0; 3,5)$, $ABCD$ là hình chữ nhật với $A(0; 0; 0)$, $B(4; 0; 0)$, $D(0; 10; 0)$. Xét tính đúng sai của các khẳng định sau:",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Tọa độ điểm $C(4; 10; 0)$.",
+          "correct": true
+        },
+        {
+          "id": "s2",
+          "text": "Phương trình mặt phẳng $(SBD)$ là $\\frac{x}{4} + \\frac{y}{10} + \\frac{z}{3,5} = 1$.",
+          "correct": true
+        },
+        {
+          "id": "s3",
+          "text": "Tọa độ của vectơ $\\overrightarrow{SC}$ là $(4; 10; -3,5)$.",
+          "correct": true
+        },
+        {
+          "id": "s4",
+          "text": "Góc giữa đường thẳng $SC$ và mặt phẳng $(SBD)$ (làm tròn đến hàng đơn vị của độ) là $20^\\circ$.",
+          "correct": false
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "- **a) Đúng:** Vì $\\overrightarrow{AD} = \\overrightarrow{BC}$ nên $C(4; 10; 0)$.\n- **b) Đúng:** Mặt phẳng $(SBD)$ đi qua $B(4; 0; 0)$, $D(0; 10; 0)$, $S(0; 0; 3,5)$ nên có phương trình đoạn chắn $\\frac{x}{4} + \\frac{y}{10} + \\frac{z}{3,5} = 1 \\Leftrightarrow 35x + 14y + 40z - 140 = 0$.\n- **c) Đúng:** $\\overrightarrow{SC} = (4; 10; -3,5)$.\n- **d) Sai:** Với $\\vec{n} = (35; 14; 40)$, ta có $\\sin(SC, (SBD)) = \\frac{|4\\cdot 35 + 10\\cdot 14 + (-3,5)\\cdot 40|}{\\sqrt{4^2 + 10^2 + (-3,5)^2}\\cdot\\sqrt{35^2 + 14^2 + 40^2}} = \\frac{280\\sqrt{53}}{9063} \\approx 0,225 \\Rightarrow (SC, (SBD)) \\approx 13^\\circ \\neq 20^\\circ$."
+    },
+    {
+      "id": "q31",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Các khí thải gây hiệu ứng nhà kính là nguyên nhân chủ yếu làm Trái Đất nóng lên. Theo OECD (Tổ chức Hợp tác và Phát triển Kinh tế), khi nhiệt độ Trái Đất tăng lên thì tổng giá trị kinh tế toàn cầu giảm. Người ta ước tính rằng khi nhiệt độ Trái Đất tăng thêm $2^\\circ\\text{C}$ thì tổng giá trị kinh tế toàn cầu giảm $3\\%$, còn khi nhiệt độ Trái Đất tăng thêm $5^\\circ\\text{C}$ thì tổng giá trị kinh tế toàn cầu giảm $10\\%$.\n\nBiết rằng nếu nhiệt độ Trái Đất tăng thêm $t^\\circ\\text{C}$, tổng giá trị kinh tế toàn cầu giảm $f(t)\\%$ thì $f(t) = k \\cdot a^t$ (trong đó $a, k$ là các hằng số dương). Nhiệt độ Trái Đất tăng thêm bao nhiêu độ C thì tổng giá trị kinh tế toàn cầu giảm $20\\%$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$9,3^\\circ\\text{C}$"
+        },
+        {
+          "id": "b",
+          "text": "$7,6^\\circ\\text{C}$"
+        },
+        {
+          "id": "c",
+          "text": "$6,7^\\circ\\text{C}$"
+        },
+        {
+          "id": "d",
+          "text": "$8,4^\\circ\\text{C}$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Theo đề bài ta có hệ $\\begin{cases} k\\cdot a^2 = 3 \\\\ k\\cdot a^5 = 10 \\end{cases} \\Rightarrow a^3 = \\frac{10}{3} \\Rightarrow a = \\sqrt[3]{\\frac{10}{3}}$ và $k = \\frac{3}{a^2}$.\nCần tìm $t$ sao cho $k\\cdot a^t = 20 \\Leftrightarrow a^{t - 2} = \\frac{20}{3} \\Leftrightarrow t = 2 + \\log_a\\left(\\frac{20}{3}\\right) \\approx 6,7^\\circ\\text{C}$."
+    },
+    {
+      "id": "q32",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình vuông cạnh bằng $a$, cạnh bên $SA = a$ và vuông góc với mặt phẳng đáy. Gọi $M, N$ lần lượt là trung điểm của $SB$ và $SD$. Gọi $\\alpha$ là góc giữa hai mặt phẳng $(AMN)$ và $(SBD)$. Tính $\\sin\\alpha$.",
+      "options": [
+        {
+          "id": "a",
+          "text": "$\\frac{\\sqrt{7}}{3}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\frac{\\sqrt{2}}{3}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\frac{1}{3}$"
+        },
+        {
+          "id": "d",
+          "text": "$\\frac{2\\sqrt{2}}{3}$"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Gọi $O = AC \\cap BD$ và $I = SO \\cap MN$. Vì $MN \\parallel BD$, $SO \\perp MN$ và $AI \\perp MN$ nên $\\alpha = ((AMN), (SBD)) = (AI, SO)$.\nTam giác $SAO$ vuông tại $A$ có $SA = a$, $AO = \\frac{a\\sqrt{2}}{2} \\Rightarrow SO = \\frac{a\\sqrt{6}}{2}$.\nSuy ra $\\sin\\widehat{ASO} = \\frac{1}{\\sqrt{3}}$, $\\cos\\widehat{ASO} = \\frac{\\sqrt{2}}{\\sqrt{3}}$.\nVì $I$ là trung điểm $SO$ nên $IA = IS = IO \\Rightarrow \\widehat{AIO} = 2\\widehat{ASO}$, do đó $\\sin\\alpha = \\sin\\widehat{AIO} = 2\\sin\\widehat{ASO}\\cos\\widehat{ASO} = 2\\cdot\\frac{1}{\\sqrt{3}}\\cdot\\frac{\\sqrt{2}}{\\sqrt{3}} = \\frac{2\\sqrt{2}}{3}$."
+    },
+    {
+      "id": "q33",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Một hộp không nắp được làm từ một mảnh các tông theo mẫu như hình dưới đây. Hộp có đáy là một hình vuông cạnh $x\\text{ (cm)}$, chiều cao $h\\text{ (cm)}$ và có thể tích là $500\\text{ (cm}^3\\text{)}$. Tìm $x$ sao cho diện tích mảnh các tông đó nhỏ nhất?",
+      "imageUrl": "images/de-01-q33.png",
+      "imageCaption": "Mẫu mảnh các tông dùng làm hộp không nắp đáy vuông cạnh $x$, chiều cao $h$",
+      "options": [
+        {
+          "id": "a",
+          "text": "$5\\text{ cm}$"
+        },
+        {
+          "id": "b",
+          "text": "$100\\text{ cm}$"
+        },
+        {
+          "id": "c",
+          "text": "$10\\text{ cm}$"
+        },
+        {
+          "id": "d",
+          "text": "$20\\text{ cm}$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Thể tích hộp: $V = x^2 h = 500 \\Rightarrow h = \\frac{500}{x^2}$ ($x > 0$).\nDiện tích mảnh các tông: $S(x) = x^2 + 4xh = x^2 + \\frac{2000}{x}$.\nTa có $S'(x) = 2x - \\frac{2000}{x^2} = \\frac{2(x^3 - 1000)}{x^2} = 0 \\Leftrightarrow x = 10$. Dễ thấy $S(x)$ đạt giá trị nhỏ nhất tại $x = 10\\text{ cm}$."
+    },
+    {
+      "id": "q34",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Một con cá hồi bơi ngược dòng để vượt một khoảng cách là $400\\text{ km}$. Vận tốc dòng nước là $10\\text{ km/h}$. Nếu vận tốc bơi của cá khi nước đứng yên là $v\\text{ (km/h)}$ thì năng lượng tiêu hao của cá trong $t$ giờ được cho bởi công thức $E(v) = cv^3 t$, trong đó $c$ là một hằng số dương, $E$ được tính bằng jun. Tìm vận tốc của cá khi nước đứng yên để năng lượng tiêu hao là ít nhất.",
+      "options": [
+        {
+          "id": "a",
+          "text": "$12\\text{ km/h}$"
+        },
+        {
+          "id": "b",
+          "text": "$15\\text{ km/h}$"
+        },
+        {
+          "id": "c",
+          "text": "$18\\text{ km/h}$"
+        },
+        {
+          "id": "d",
+          "text": "$20\\text{ km/h}$"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Điều kiện $v > 10$. Thời gian bơi ngược dòng là $t = \\frac{400}{v - 10}$.\nNăng lượng tiêu hao: $E(v) = 400c \\cdot \\frac{v^3}{v - 10}$.\nĐạo hàm: $E'(v) = 400c \\cdot \\frac{3v^2(v - 10) - v^3}{(v - 10)^2} = 400c \\cdot \\frac{2v^2(v - 15)}{(v - 10)^2} = 0 \\Leftrightarrow v = 15\\text{ km/h}$ (đạt cực tiểu)."
+    },
+    {
+      "id": "q35",
+      "type": "fill_in_blank",
+      "points": 1.0,
+      "prompt": "Gọi $S$ là tập hợp các số tự nhiên có $9$ chữ số và chia hết cho $9$. Chọn ngẫu nhiên một số từ tập hợp $S$, tính xác suất để số được chọn có các chữ số đôi một khác nhau (làm tròn đến hàng phần nghìn): {{0}}.",
+      "blanks": [
+        {
+          "index": 0,
+          "acceptedAnswers": [
+            "0,007",
+            "0.007"
+          ],
+          "caseSensitive": false
+        }
+      ],
+      "partialCredit": true,
+      "explanation": "Tập $S = \\{100000008; 100000017; \\dots; 999999999\\}$ có $n(S) = \\frac{999999999 - 100000008}{9} + 1 = 10^8$ phần tử.\nVì $0 + 1 + 2 + \\dots + 9 = 45 \\vdots 9$, nên một số gồm $9$ chữ số đôi một khác nhau chia hết cho $9$ phải bỏ đi chữ số $9$ hoặc bỏ đi chữ số $0$:\n- Bỏ số $9$ (dùng $\\{0, 1, \\dots, 8\\}$): có $9! - 8!$ số.\n- Bỏ số $0$ (dùng $\\{1, 2, \\dots, 9\\}$): có $9!$ số.\nVậy $P(A) = \\frac{9! - 8! + 9!}{10^8} = \\frac{685440}{10^8} = 0,0068544 \\approx 0,007$."
+    },
+    {
+      "id": "q36",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Trong không gian $Oxyz$, cho hai mặt cầu $(S): (x - 1)^2 + (y - 2)^2 + (z + 1)^2 = 9$ và $(S'): (x - 1)^2 + (y + 2)^2 + (z - 2)^2 = 16$. Biết rằng các giao điểm của hai mặt cầu đã cho luôn thuộc một đường tròn $(C)$. Gọi $J(a; b; c)$ là tâm của $(C)$. Giá trị $T = 2a + b + c$ bằng:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$T = \\frac{66}{25}$"
+        },
+        {
+          "id": "b",
+          "text": "$T = \\frac{62}{25}$"
+        },
+        {
+          "id": "c",
+          "text": "$T = \\frac{109}{25}$"
+        },
+        {
+          "id": "d",
+          "text": "$T = \\frac{59}{25}$"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Trừ hai phương trình mặt cầu theo vế thu được mặt phẳng $(\\alpha)$ chứa $(C)$: $4y - 3z - 2 = 0$.\nHai mặt cầu có tâm $I(1; 2; -1)$ và $I'(1; -2; 2)$, đường thẳng $II'$ có phương trình tham số $\\begin{cases} x = 1 \\\\ y = 2 + 4t \\\\ z = -1 - 3t \\end{cases}$.\nTâm $J = II' \\cap (\\alpha) \\Rightarrow 4(2 + 4t) - 3(-1 - 3t) - 2 = 0 \\Leftrightarrow 25t + 9 = 0 \\Leftrightarrow t = -\\frac{9}{25}$.\nSuy ra $J\\left(1; \\frac{14}{25}; \\frac{2}{25}\\right)$, nên $T = 2a + b + c = 2 + \\frac{14}{25} + \\frac{2}{25} = \\frac{66}{25}$."
+    },
+    {
+      "id": "q37",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Có bao nhiêu số nguyên $x$ sao cho tồn tại số thực dương $y$ thỏa mãn $2^{x^2 + y^2} = 2 \\cdot 2^{y - x}$?",
+      "options": [
+        {
+          "id": "a",
+          "text": "$1$"
+        },
+        {
+          "id": "b",
+          "text": "$2$"
+        },
+        {
+          "id": "c",
+          "text": "$3$"
+        },
+        {
+          "id": "d",
+          "text": "$4$"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Phương trình tương đương $x^2 + y^2 = y - x + 1 \\Leftrightarrow y^2 - y = -x^2 - x + 1$.\nXét $f(y) = y^2 - y$ trên $(0; +\\infty)$, ta có $\\min_{(0; +\\infty)} f(y) = f\\left(\\frac{1}{2}\\right) = -\\frac{1}{4}$ và tập giá trị là $\\left[-\\frac{1}{4}; +\\infty\\right)$.\nDo đó tồn tại $y > 0$ khi và chỉ khi $-x^2 - x + 1 \\ge -\\frac{1}{4} \\Leftrightarrow \\frac{-1 - \\sqrt{6}}{2} \\le x \\le \\frac{-1 + \\sqrt{6}}{2}$.\nVì $x \\in \\mathbb{Z}$ nên $x \\in \\{-1; 0\\}$, có $2$ giá trị nguyên."
+    },
+    {
+      "id": "q38",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Gọi $m$ là giá trị để đồ thị $(C_m)$ của hàm số $y = \\frac{x^2 + 2mx + 2m^2 - 1}{x - 1}$ cắt trục hoành tại hai điểm phân biệt và các tiếp tuyến với $(C_m)$ tại hai điểm này vuông góc với nhau. Khi đó ta có:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$m \\in (1; 2)$"
+        },
+        {
+          "id": "b",
+          "text": "$m \\in (-2; -1)$"
+        },
+        {
+          "id": "c",
+          "text": "$m \\in (0; 1)$"
+        },
+        {
+          "id": "d",
+          "text": "$m \\in (-1; 0)$"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Phương trình hoành độ giao điểm: $f(x) = x^2 + 2mx + 2m^2 - 1 = 0$ ($x \\neq 1$). Điều kiện có $2$ nghiệm phân biệt khác $1$: $-1 < m < 1$ và $m \\neq 0$.\nTheo định lý Vi-ét: $x_1 + x_2 = -2m$, $x_1 x_2 = 2m^2 - 1$.\nTại hai giao điểm ($f(x_i) = 0$), hệ số góc tiếp tuyến là $y'(x_i) = \\frac{f'(x_i)}{x_i - 1} = \\frac{2x_i + 2m}{x_i - 1}$.\nHai tiếp tuyến vuông góc $\\Leftrightarrow y'(x_1)y'(x_2) = -1 \\Leftrightarrow 6m^2 + 2m - 4 = 0 \\Leftrightarrow m = -1 \\text{ (loại)}$ hoặc $m = \\frac{2}{3} \\text{ (thỏa mãn)}$.\nVậy $m = \\frac{2}{3} \\in (0; 1)$."
+    },
+    {
+      "id": "q39",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Người ta tạo ra cái bình hoa bằng cách quay hình tạo bởi hai nửa đường tròn đường kính $BC$, đường kính $CD$ và đoạn $AB$ quay xung quanh trục $AE$. Biết bán kính của hai đường tròn bằng nhau và bằng $10\\text{ cm}$; đoạn $AB = 15\\text{ cm}$ và vuông góc với trục (như hình vẽ dưới). Hỏi thể tích bình gần nhất với giá trị nào sau đây?",
+      "imageUrl": "images/de-01-q39.png",
+      "imageCaption": "Hình tạo bởi hai nửa đường tròn đường kính $BC, CD$ và đoạn $AB$ quay quanh trục $AE$",
+      "options": [
+        {
+          "id": "a",
+          "text": "$12$ lít"
+        },
+        {
+          "id": "b",
+          "text": "$3$ lít"
+        },
+        {
+          "id": "c",
+          "text": "$20$ lít"
+        },
+        {
+          "id": "d",
+          "text": "$37$ lít"
+        }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Gắn hệ trục tọa độ $Oxy$ sao cho trục $Ox$ trùng với $AE$, tâm $J(10; 15)$ và tâm $I(30; 15)$, bán kính $R = 10$.\n- Thể tích khối tròn xoay tạo bởi nửa đường tròn tâm $J$ (cung $CD$): $V_1 = \\pi \\int_0^{20} \\left(15 - \\sqrt{100 - (x - 10)^2}\\right)^2 dx \\approx 3521,55\\text{ cm}^3$.\n- Thể tích khối tròn xoay tạo bởi nửa đường tròn tâm $I$ (cung $CB$): $V_2 = \\pi \\int_{20}^{40} \\left(15 + \\sqrt{100 - (x - 30)^2}\\right)^2 dx \\approx 33130,36\\text{ cm}^3$.\nTổng thể tích $V = V_1 + V_2 \\approx 36652\\text{ cm}^3 \\approx 36,65\\text{ lít}$, gần nhất với $37$ lít."
+    },
+    {
+      "id": "q40",
+      "type": "single_choice",
+      "points": 1.0,
+      "prompt": "Trong không gian $Oxyz$, cho $A(1; 1; 1)$ và hai đường thẳng $d_1: \\begin{cases} x = 2 - 2t \\\\ y = 1 \\\\ z = -2 + t \\end{cases}$, $d_2: \\begin{cases} x = 5 + 3s \\\\ y = 1 \\\\ z = 3 - s \\end{cases}$. Gọi $B, C$ là các điểm lần lượt di động trên $d_1, d_2$. Giá trị nhỏ nhất của biểu thức $P = AB + BC + CA$ là:",
+      "options": [
+        {
+          "id": "a",
+          "text": "$2\\sqrt{29}$"
+        },
+        {
+          "id": "b",
+          "text": "$\\sqrt{29}$"
+        },
+        {
+          "id": "c",
+          "text": "$\\sqrt{30}$"
+        },
+        {
+          "id": "d",
+          "text": "$2\\sqrt{30}$"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Nhận thấy $A, d_1, d_2$ cùng nằm trong mặt phẳng $(\\alpha): y = 1$ và $d_1$ cắt $d_2$.\n- Lấy $A_1$ đối xứng với $A$ qua $d_1$: hình chiếu của $A$ lên $d_1$ là $I(0; 1; -1) \\Rightarrow A_1(-1; 1; -3)$.\n- Lấy $A_2$ đối xứng với $A$ qua $d_2$: hình chiếu của $A$ lên $d_2$ là $J(2; 1; 4) \\Rightarrow A_2(3; 1; 7)$.\nKhi đó $P = AB + BC + CA = A_1B + BC + CA_2 \\ge A_1A_2 = \\sqrt{4^2 + 0^2 + 10^2} = 2\\sqrt{29}$."
+    }
+  ]
+}

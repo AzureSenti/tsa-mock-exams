@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "id": "tsa-doc-hieu-01",
+  "title": "Đề luyện thi TSA 2026 - Đề 01: Tư duy Đọc hiểu",
+  "description": "Phần 2: Tư duy Đọc hiểu — Đề luyện thi Đánh giá tư duy (TSA) 2026, Đại học Bách khoa Hà Nội. Gồm 2 bài đọc hiểu (Chụp ảnh bằng sóng siêu âm; Khủng hoảng khí hậu tại Bắc Cực) với 20 câu hỏi trắc nghiệm (Câu 41–60).",
+  "durationMinutes": 30,
+  "passages": [
+    {
+      "id": "p1",
+      "title": "Bài đọc 1: Chụp ảnh bằng sóng siêu âm",
+      "content": "### Chụp ảnh bằng sóng siêu âm\n\n**[Đoạn 1]** Khi mang thai, đa số các phụ nữ đều đi chụp ảnh bằng siêu âm để xem tình trạng thai nhi, đặc biệt để kiểm tra các dị tật, sự phát triển của thai hay xác định giới tính. Tuy kết quả thu được là một tờ giấy có in ảnh rõ ràng, nhưng ít ai nói là chụp ảnh bằng siêu âm mà chỉ nói gọn là siêu âm, thí dụ hỏi: *Siêu âm chưa? Siêu âm con trai hay con gái?* Vậy siêu âm là gì và chụp ảnh bằng siêu âm dựa trên cơ chế gì?\n\n**[Đoạn 2]** Sóng âm là sự truyền dao động cơ trong môi trường khí, lỏng cũng như rắn. Sóng âm có tần số từ $20\\,000\\text{ Hz}$ đến $10^9\\text{ Hz}$ gọi là sóng siêu âm. Với tần số cao như vậy, người ta dễ tạo tia sóng siêu âm mảnh đi thẳng như một tia sáng. Tuy sóng siêu âm là sóng cơ (sóng đàn hồi), về bản chất hoàn toàn khác với ánh sáng là sóng điện từ nhưng việc truyền tia siêu âm qua các môi trường có những nét giống như truyền tia sáng. Thí dụ về quang học, ta xét một tia sáng chiếu xuống một hồ nước. Khi đến mặt phân cách giữa không khí và nước, tia sáng bị phản xạ một phần, một phần bị khúc xạ. Nếu nước trong, ta có thể nhìn thấy đáy hồ. Đó là do ánh sáng đến đáy hồ phản xạ lại đến mắt ta.\n\n**[Đoạn 3]** Nhìn vào cơ thể người bằng tia siêu âm cũng tương tự như nhìn vào cái hồ bằng tia sáng. Thật vậy, cơ thể người chứa nhiều nước và tia siêu âm rất dễ dàng đi vào môi trường như vậy không khác gì tia sáng chiếu vào hồ nước. Tốc độ siêu âm đi vào cơ thể cỡ $1\\,500\\text{ m/s}$, nhưng tùy thuộc chất liệu chỗ nhiều nước, chỗ nhiều mỡ, chỗ nhiều thịt v.v. mà **tốc độ đó** thay đổi cỡ $\\pm 60\\text{ m/s}$. Điều quan trọng là khi đi qua mặt phân cách giữa hai bộ phận của cơ thể do chất liệu khác nhau, nên tia siêu âm bị phản xạ không nhiều thì ít. Sau khi bị phản xạ ở mặt phân cách, tia siêu âm đi thẳng bị yếu đi, lại tiếp tục hành trình, nếu gặp mặt phân cách khác lại bị phản xạ, bị yếu đi và lại tiếp tục đi... Sau một số lần phản xạ như thế, đến một lúc tia siêu âm đi thẳng quá yếu, xem như bị tắt hẳn. Đối với cơ thể người, do cơ chế mỗi lần phản xạ bị yếu đi như vậy nên tia siêu âm đi vào cơ thể chỉ vài chục centimet xem như bị tắt. Nhưng chính nhờ cơ chế bị phản xạ nhiều lần này mà máy chụp ảnh siêu âm có thể chụp được ảnh bên trong cơ thể đến độ sâu vài chục centimet.\n\n**[Đoạn 4]** Trong một máy chụp ảnh siêu âm, bộ phận quan trọng nhất là bộ phận đầu dò gồm bốn viên áp điện được đặt trên hình trụ quay được. Mỗi viên áp điện có thể phát ra các xung sóng siêu âm đồng thời thu được các xung sóng siêu âm phản xạ từ các mô, các bộ phận trong cơ thể. Trong mỗi giây đồng hồ, chu trình thu, phát lặp lại đến $400$ lần. Quy trình chụp ảnh của máy chụp ảnh siêu âm có thể phân ra ba giai đoạn như sau:\n\n- **a) Phát ra sóng siêu âm:** Máy phát ra xung điện dẫn đến viên áp điện, viên áp điện phát xung siêu âm với tần số nhất định.\n- **b) Các mô phản xạ sóng siêu âm tạo ra tiếng vọng:** Mỗi khi chùm siêu âm đi từ môi trường này sang môi trường kia, bị phản xạ (một phần) ở mặt phân cách. Khi viên áp điện nhận được tiếng vọng (sóng siêu âm phản xạ), viên áp điện biến siêu âm thành xung điện. Có thể gặp nhiều mặt phân cách có nhiều tiếng vọng. Máy phân tích thời gian giữa xung điện phát ra và các xung điện do phản xạ gây nên để từ đó tính các khoảng thời gian và các khoảng cách đến các mặt phản xạ.\n- **c) Quét tia siêu âm để dựng ảnh:** Các viên áp điện dịch chuyển theo nhịp độ quay của hình trụ gắn các viên áp điện. Máy căn cứ vào các số liệu về khoảng cách và tốc độ truyền siêu âm để dựng lên hình ảnh.\n\nDo những đặc điểm truyền và phản xạ sóng siêu âm, nên các máy chụp ảnh bằng siêu âm thường không phải là vạn năng mà là chuyên dụng (như máy chụp ảnh siêu âm dùng cho thai nhi, máy chụp ảnh siêu âm dùng để chụp gan, máy chụp ảnh siêu âm đo loãng xương, v.v.). Ưu điểm rất lớn của phép chụp ảnh bằng tia siêu âm là ít độc hại so với chụp ảnh tia X hay chụp ảnh bằng tia phóng xạ."
+    },
+    {
+      "id": "p2",
+      "title": "Bài đọc 2: Khủng hoảng khí hậu tại Bắc Cực",
+      "content": "**[Đoạn 1]** Trong một báo cáo về sự ấm lên của Bắc Cực, các nhà khoa học châu Âu đã kiểm tra dữ liệu về lịch sử nhiệt độ và phát hiện ra rằng nhiệt độ của Siberia — nơi nổi tiếng với nhiệt độ mùa đông lạnh nhất ở Bắc bán cầu (nhiệt độ trung bình mùa đông khoảng $-50^\\circ\\text{C}$) — đã ấm lên bất thường kể từ tháng 1/2020. Các nhà khoa học dự báo, đến năm 2050, hàng ngàn kilomet đường ống và đường giao thông, các tòa nhà, mỏ dầu và bể chứa, cảng hàng không, các cơ sở hạ tầng... trên khắp Bắc Cực sẽ bị ảnh hưởng nghiêm trọng khi mà gần $\\frac{1}{4}$ đất liền nơi đây nằm trên lớp băng vĩnh cửu. Thiệt hại có thể lên tới hàng trăm tỷ USD.\n\n**[Đoạn 2]** Nhiệt độ tăng khiến cháy rừng xảy ra thường xuyên hơn ở Bắc Cực. Tháng 8 năm ngoái, hơn $4\\text{ triệu ha}$ rừng ở Siberia đã bốc cháy. Cháy rừng ở Bắc Cực cũng gây hậu quả rất lớn đối với khí hậu toàn cầu khi mà diện tích rừng nơi đây bao phủ $33\\%$ diện tích đất bề mặt Trái Đất và lưu trữ khoảng $50\\%$ lượng carbon trong lòng đất trên thế giới — nhiều hơn lượng carbon nằm trong tất cả sinh khối thực vật trên thế giới và tương đương với lượng carbon trong khí quyển.\n\n**[Đoạn 3]** Nhiệt độ cao, cháy rừng, băng vĩnh cửu tan sẽ giải phóng khí carbon và metan đang bị lưu giữ. Chuyên gia về khí metan ở Bắc Cực — Katey Walter Anthony (Đại học Alaska, Mỹ) cho biết: *\"Khí carbon dioxide và metan thoát ra từ các địa điểm tan băng vĩnh cửu và các vụ cháy, chúng không chỉ tồn tại ở Bắc Cực mà sẽ hòa vào khí quyển và lưu thông trên toàn cầu, góp phần làm tăng nồng độ khí nhà kính\"*. Theo Báo cáo Bắc Cực năm 2019 của Cơ quan Quản lý khí quyển và đại dương quốc gia Mỹ (NOAA), băng tan khắp Bắc Cực có thể sẽ thải ra khoảng $300\\text{–}600\\text{ triệu tấn}$ carbon ròng mỗi năm vào bầu khí quyển Trái Đất. Kể từ khi có **dữ liệu vệ tinh** (năm 1979) đến nay, băng ở Bắc Cực vào mùa hè đã mất tới $40\\%$ diện tích và $70\\%$ khối lượng. Đây là một trong những dấu hiệu rõ ràng nhất về sự nóng lên toàn cầu.\n\n**[Đoạn 4]** Vùng cực của Trái Đất có nhiệt độ lạnh không chỉ vì nhận được ít ánh nắng mặt trời trực tiếp mà còn vì nơi đây có những khối băng trắng khổng lồ có tác dụng như **tấm gương khổng lồ** phản xạ hầu hết ánh sáng mặt trời trở lại không gian. Trong khi đó nước biển lại hấp thụ nhiệt từ ánh sáng mặt trời. Chính vì vậy, khi băng ở Bắc Cực tan chảy sẽ làm nước biển dâng, làm tăng diện tích bao phủ bởi nước biển, tạo ra một vòng luẩn quẩn khiến nhiệt độ Trái Đất ngày càng ấm lên.\n\n**[Đoạn 5]** Băng Bắc Cực còn ảnh hưởng đến thời tiết trên toàn thế giới thông qua việc tác động tới dòng hải lưu. Đại dương và không khí hoạt động như động cơ nhiệt, vận chuyển nhiệt đến các cực một cách thường xuyên thông qua hoàn lưu khí quyển và dòng hải lưu để tạo ra sự cân bằng. Diện tích băng biển giảm sẽ ảnh hưởng đến những quá trình này. Nhiệt độ vùng cực ấm lên phá vỡ lưu lượng nhiệt tổng thể của Trái Đất, trong khi hướng gió thay đổi đẩy nhiều băng hơn từ biển Bắc Cực về phía Đại Tây Dương. Tại đây, chúng sẽ tan thành nước lạnh và ngăn cản dòng hải lưu ấm lưu chuyển từ vùng nhiệt đới.\n\n**[Đoạn 6]** Sự nóng lên bất thường của Bắc Cực còn làm giảm chênh lệch nhiệt độ và áp suất giữa Bắc Cực và vĩ độ thấp — nơi có nhiều người sinh sống. Điển hình như **lãnh nguyên** của làng Russkoye Ustye (Siberia), quần xã sinh vật lạnh nhất hành tinh, cũng đang bốc cháy. Các tòa nhà cũ của ngôi làng này đã chìm xuống sông trong $3$ thập kỷ qua do sự xói mòn và tan băng vĩnh cửu gây ra. Trưởng làng, ông Portnyagin cho biết: *\"Đây là năm thứ 2 liên tiếp chúng tôi không có băng để di chuyển bằng xe trượt tuyết trong tháng 6. Trong khi đó, người dân làng không quen với nhiệt độ cao đã bị đau đầu và gặp các vấn đề về da. Những đàn cá cũng không còn thấy xuất hiện vì chúng lặn sâu xuống đáy biển. Các ngư dân đang vô cùng khốn khổ\"*.\n\n**[Đoạn 7]** Trong khi người dân và các nhà khoa học đang rất lo lắng về những thay đổi bất thường và nhanh chóng của khí hậu Bắc Cực cũng như tương lai của khí hậu toàn cầu, thì các nhà chính trị lại dường như đang quan tâm hơn tới khía cạnh kinh tế và quyền kiểm soát Bắc Cực. Sở dĩ như vậy vì vùng cực này chứa đựng nguồn tài nguyên khổng lồ ($30\\%$ trữ lượng khí đốt và $13\\%$ trữ lượng dầu mỏ của thế giới chưa được khai thác; nhiều mỏ kim loại hiếm dùng để chế tạo linh kiện điện tử và vũ khí). Khi băng tan, việc khai thác các nguồn tài nguyên này sẽ dễ dàng hơn rất nhiều. Lựa chọn kinh tế hay khí hậu là bài toán đang được đặt ra và gây nhiều tranh cãi."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "**Câu 41:** Ý chính của bài viết trên là gì?",
+      "options": [
+        { "id": "a", "text": "Các bộ phận cấu tạo chính của máy chụp ảnh siêu âm." },
+        { "id": "b", "text": "Cơ chế tạo ảnh và nguyên lý hoạt động của máy chụp ảnh siêu âm." },
+        { "id": "c", "text": "Sự so sánh giữa quá trình chụp ảnh siêu âm và chụp ảnh quang học." },
+        { "id": "d", "text": "Những ưu điểm nổi bật của máy chụp ảnh siêu âm." }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Toàn bộ bài đọc tập trung giải đáp câu hỏi ở đoạn 1 (*\"Vậy siêu âm là gì và chụp ảnh bằng siêu âm dựa trên cơ chế gì?\"*), trình bày bản chất sóng siêu âm, cơ chế truyền – phản xạ tạo ảnh và quy trình hoạt động 3 giai đoạn của máy chụp ảnh siêu âm. **Đáp án: B.**"
+    },
+    {
+      "id": "q2",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "**Câu 42:** Trong **đoạn 2** và **đoạn 3**, tác giả có dụng ý gì khi nhắc đến sóng siêu âm và sóng ánh sáng?",
+      "options": [
+        { "id": "a", "text": "So sánh tốc độ truyền trong chất lỏng của hai loại sóng này." },
+        { "id": "b", "text": "So sánh chất lượng hình ảnh của hai phương pháp tạo ảnh." },
+        { "id": "c", "text": "Khẳng định sự giống nhau về cơ chế tạo ảnh của hai loại sóng này." },
+        { "id": "d", "text": "Khẳng định sự giống nhau về bản chất cùng là sóng cơ của hai loại sóng này." }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Đoạn 2 và đoạn 3 chỉ ra rằng tuy khác bản chất (sóng cơ và sóng điện từ), việc truyền và phản xạ của tia siêu âm qua cơ thể người tương tự như tia sáng chiếu xuống hồ nước, từ đó **khẳng định sự giống nhau về cơ chế tạo ảnh** của hai loại sóng này. **Đáp án: C.**"
+    },
+    {
+      "id": "q3",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "**Câu 43:** Cụm từ **\"tốc độ đó\"** dùng để chỉ khái niệm nào dưới đây?",
+      "options": [
+        { "id": "a", "text": "Tốc độ ánh sáng trong chất lỏng." },
+        { "id": "b", "text": "Tốc độ phản xạ ở mặt phân cách." },
+        { "id": "c", "text": "Tốc độ khúc xạ của ánh sáng." },
+        { "id": "d", "text": "Tốc độ siêu âm đi vào cơ thể." }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Trong đoạn 3: *\"Tốc độ siêu âm đi vào cơ thể cỡ $1\\,500\\text{ m/s}$, nhưng tùy thuộc chất liệu chỗ nhiều nước, chỗ nhiều mỡ, chỗ nhiều thịt v.v. mà **tốc độ đó** thay đổi cỡ $\\pm 60\\text{ m/s}$.\"* Do đó, cụm từ **\"tốc độ đó\"** chỉ **tốc độ siêu âm đi vào cơ thể**. **Đáp án: D.**"
+    },
+    {
+      "id": "q4",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "**Câu 44:** Theo **đoạn 3**, vì sao tia siêu âm bị tắt khi lan truyền vào cơ thể người?",
+      "options": [
+        { "id": "a", "text": "Sóng siêu âm bị khúc xạ nhiều lần khi đi vào cơ thể." },
+        { "id": "b", "text": "Công suất phát sóng siêu âm đi vào cơ thể không lớn." },
+        { "id": "c", "text": "Sóng siêu âm bị tắt khi lan truyền theo đường thẳng trong môi trường chất lỏng." },
+        { "id": "d", "text": "Phản xạ xảy ra liên tục tại các mặt phân cách giữa các bộ phận trong cơ thể." }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Đoạn 3 nêu rõ: khi đi qua các mặt phân cách giữa các bộ phận có chất liệu khác nhau, tia siêu âm bị phản xạ và yếu đi liên tục; sau một số lần phản xạ như thế (chỉ vài chục centimet), tia đi thẳng quá yếu nên xem như bị tắt hẳn. **Đáp án: D.**"
+    },
+    {
+      "id": "q5",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "**Câu 45:** Câu nào sau đây **KHÔNG** phản ánh đúng nội dung của bài đọc?",
+      "options": [
+        { "id": "a", "text": "Sự lan truyền của tia siêu âm qua các môi trường có những nét giống như truyền tia sáng." },
+        { "id": "b", "text": "Cơ chế tạo ảnh của máy siêu âm dựa trên phản xạ của sóng siêu âm ở các mặt phân cách." },
+        { "id": "c", "text": "Sóng siêu âm và sóng ánh sáng có cùng bản chất là sóng điện từ." },
+        { "id": "d", "text": "Sóng siêu âm là sóng âm với tần số từ $20\\,000\\text{ Hz}$ đến $10^9\\text{ Hz}$." }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Đoạn 2 khẳng định sóng siêu âm là **sóng cơ (sóng đàn hồi)**, *\"về bản chất hoàn toàn khác với ánh sáng là sóng điện từ\"*. Vì vậy khẳng định C sai. **Đáp án: C.**"
+    },
+    {
+      "id": "q6",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "**Câu 46:** Ý nào dưới đây thể hiện đầy đủ vai trò của tấm áp điện trong đầu dò của máy siêu âm?",
+      "options": [
+        { "id": "a", "text": "Thu sóng siêu âm với tần số thấp." },
+        { "id": "b", "text": "Thay đổi tần số của sóng siêu âm phản xạ đạt cực đại." },
+        { "id": "c", "text": "Phát ra sóng siêu âm và thu sóng siêu âm phản xạ về." },
+        { "id": "d", "text": "Phát ra sóng siêu âm với tần số cao." }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Đoạn 4 nêu rõ: *\"Mỗi viên áp điện có thể phát ra các xung sóng siêu âm đồng thời thu được các xung sóng siêu âm phản xạ từ các mô, các bộ phận trong cơ thể.\"* **Đáp án: C.**"
+    },
+    {
+      "id": "q7",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "**Câu 47:** Bước nào sau đây **KHÔNG** được nêu trong quá trình *các mô phản xạ sóng siêu âm tạo ra tiếng vọng*?",
+      "options": [
+        { "id": "a", "text": "Chùm siêu âm bị phản xạ ở mặt phân cách." },
+        { "id": "b", "text": "Viên áp điện biến siêu âm thành xung điện." },
+        { "id": "c", "text": "Thông số về tốc độ truyền siêu âm được sử dụng để dựng hình ảnh." },
+        { "id": "d", "text": "Các khoảng thời gian và khoảng cách đến các mặt phản xạ được đo lường." }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Phương án C thuộc giai đoạn **(c) Quét tia siêu âm để dựng ảnh**, không thuộc giai đoạn **(b) Các mô phản xạ sóng siêu âm tạo ra tiếng vọng**. **Đáp án: C.**"
+    },
+    {
+      "id": "q8",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "**Câu 48:** Các ý trong *\"Quy trình ... lên hình ảnh\"* (phần quy trình gồm các ý **a, b, c**) được sắp xếp theo trình tự nào?",
+      "options": [
+        { "id": "a", "text": "Từ ít quan trọng nhất đến quan trọng nhất." },
+        { "id": "b", "text": "Từ quan trọng nhất đến ít quan trọng nhất." },
+        { "id": "c", "text": "Theo trình tự không gian." },
+        { "id": "d", "text": "Theo trình tự thời gian." }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Quy trình gồm 3 giai đoạn **(a) Phát sóng → (b) Nhận tiếng vọng phản xạ → (c) Quét tia để dựng ảnh** là chuỗi các bước xảy ra liên tiếp theo **trình tự thời gian**. **Đáp án: D.**"
+    },
+    {
+      "id": "q9",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "**Câu 49:** Ưu điểm của phương pháp chụp ảnh siêu âm được nhắc đến trong bài là gì?",
+      "options": [
+        { "id": "a", "text": "Ít độc hại so với chụp ảnh bằng tia phóng xạ." },
+        { "id": "b", "text": "Máy siêu âm có cấu tạo đơn giản, dễ chế tạo." },
+        { "id": "c", "text": "Ảnh chụp bằng sóng siêu âm cho độ sắc nét cao." },
+        { "id": "d", "text": "Có thể chế tạo máy chụp ảnh siêu âm vạn năng." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Câu cuối bài viết nêu rõ: *\"Ưu điểm rất lớn của phép chụp ảnh bằng tia siêu âm là ít độc hại so với chụp ảnh tia X hay chụp ảnh bằng tia phóng xạ.\"* **Đáp án: A.**"
+    },
+    {
+      "id": "q10",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p1",
+      "prompt": "**Câu 50:** Điền từ thích hợp vào chỗ trống:\n\n*Trong một máy chụp ảnh siêu âm, bộ phận quan trọng nhất là ______.*",
+      "options": [
+        { "id": "a", "text": "bộ phận đầu dò" },
+        { "id": "b", "text": "viên áp điện" },
+        { "id": "c", "text": "xung điện" },
+        { "id": "d", "text": "bộ phận chụp ảnh" }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Theo đoạn 4: *\"Trong một máy chụp ảnh siêu âm, bộ phận quan trọng nhất là **bộ phận đầu dò** gồm bốn viên áp điện được đặt trên hình trụ quay được.\"* **Đáp án: A.**"
+    },
+    {
+      "id": "q11",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "**Câu 51:** Ý chính của bài viết trên là gì?",
+      "options": [
+        { "id": "a", "text": "Tranh cãi chủ quyền và lợi ích kinh tế giữa các quốc gia ở Bắc Cực." },
+        { "id": "b", "text": "Nguyên nhân của hiện tượng khí hậu ấm lên ở Bắc Cực." },
+        { "id": "c", "text": "Khủng hoảng khí hậu tại Bắc Cực và những hệ luỵ." },
+        { "id": "d", "text": "Thiệt hại kinh tế do hiện tượng khí hậu ấm lên ở Bắc Cực." }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Bài viết trình bày thực trạng sự ấm lên bất thường ở Bắc Cực (cháy rừng, băng vĩnh cửu tan) cùng hàng loạt hệ lụy về hạ tầng, khí nhà kính, dòng hải lưu, đời sống người dân bản địa và tranh cãi kinh tế – khí hậu. **Đáp án: C.**"
+    },
+    {
+      "id": "q12",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "**Câu 52:** Theo **đoạn 2** của bài viết, phần lớn lượng carbon ở Bắc Cực nằm ở đâu?",
+      "options": [
+        { "id": "a", "text": "Trong sinh khối động vật." },
+        { "id": "b", "text": "Trong sinh khối thực vật." },
+        { "id": "c", "text": "Trong khí quyển." },
+        { "id": "d", "text": "Trong lòng đất." }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Đoạn 2 nêu rõ rừng Bắc Cực *\"lưu trữ khoảng $50\\%$ lượng carbon **trong lòng đất** trên thế giới — nhiều hơn lượng carbon nằm trong tất cả sinh khối thực vật trên thế giới và tương đương với lượng carbon trong khí quyển\"*. **Đáp án: D.**"
+    },
+    {
+      "id": "q13",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "**Câu 53:** Cụm từ **\"dữ liệu vệ tinh\"** trong **đoạn 3** để chỉ loại dữ liệu về điều gì?",
+      "options": [
+        { "id": "a", "text": "Dữ liệu về độ bao phủ băng." },
+        { "id": "b", "text": "Dữ liệu về nồng độ khí nhà kính." },
+        { "id": "c", "text": "Dữ liệu về lượng carbon ròng." },
+        { "id": "d", "text": "Dữ liệu về nền nhiệt độ cao." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Đoạn 3 viết: *\"Kể từ khi có **dữ liệu vệ tinh** (năm 1979) đến nay, băng ở Bắc Cực vào mùa hè đã mất tới $40\\%$ diện tích và $70\\%$ khối lượng.\"* Do đó, dữ liệu vệ tinh được dùng để theo dõi **độ bao phủ băng** (diện tích và khối lượng băng). **Đáp án: A.**"
+    },
+    {
+      "id": "q14",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "**Câu 54:** Theo **đoạn 3**, có thể kết luận gì về các khí nhà kính?",
+      "options": [
+        { "id": "a", "text": "Chúng được tạo ra ở một nơi nhưng có thể gây tác động ở nơi khác." },
+        { "id": "b", "text": "Chúng chỉ tồn tại cục bộ tại một số khu vực nhất định." },
+        { "id": "c", "text": "Chúng có nồng độ tập trung cao hơn ở các vùng cực." },
+        { "id": "d", "text": "Chúng do hai thủ phạm chính gây ra là băng tan và cháy rừng." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Đoạn 3 khẳng định: *\"...chúng không chỉ tồn tại ở Bắc Cực mà sẽ hòa vào khí quyển và lưu thông trên toàn cầu, góp phần làm tăng nồng độ khí nhà kính\"* — tức được phát thải ở một nơi nhưng gây tác động trên phạm vi toàn cầu. **Đáp án: A.**"
+    },
+    {
+      "id": "q15",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "**Câu 55:** Ở **đoạn 4**, tác giả so sánh lớp băng bao phủ vùng cực với **\"tấm gương khổng lồ\"** nhằm mục đích gì?",
+      "options": [
+        { "id": "a", "text": "Minh họa cho sự thật rằng các vùng này có quá ít đất liền, chủ yếu được đại dương bao phủ." },
+        { "id": "b", "text": "Nhấn mạnh vẻ đẹp tráng lệ của các vùng cực mà không khu vực địa lí nào khác có được." },
+        { "id": "c", "text": "Lý giải tại sao nơi này nhận được nhiều ánh sáng mặt trời như những khu vực khác." },
+        { "id": "d", "text": "Minh họa cho một đặc điểm khiến khí hậu các vùng cực vô cùng lạnh giá." }
+      ],
+      "correctOptionId": "d",
+      "explanation": "Tác giả dùng hình ảnh **\"tấm gương khổng lồ\"** để minh họa đặc điểm phản xạ hầu hết ánh sáng mặt trời trở lại không gian — một trong các nguyên nhân khiến khí hậu vùng cực vô cùng lạnh giá. **Đáp án: D.**"
+    },
+    {
+      "id": "q16",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "**Câu 56:** Khí hậu ấm lên ở vùng cực ảnh hưởng thế nào tới nền khí hậu chung của Trái Đất?",
+      "options": [
+        { "id": "a", "text": "Phá vỡ vòng tuần hoàn nhiệt trên hành tinh." },
+        { "id": "b", "text": "Phá vỡ vòng tuần hoàn nước trên hành tinh." },
+        { "id": "c", "text": "Phá vỡ vòng tuần hoàn carbon trên hành tinh." },
+        { "id": "d", "text": "Phá vỡ vòng tuần hoàn không khí trên hành tinh." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Đoạn 5 nêu rõ: *\"Nhiệt độ vùng cực ấm lên **phá vỡ lưu lượng nhiệt tổng thể của Trái Đất**\"* (tương đương phá vỡ vòng tuần hoàn nhiệt trên hành tinh). **Đáp án: A.**"
+    },
+    {
+      "id": "q17",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "**Câu 57:** Từ **\"lãnh nguyên\"** là khái niệm chỉ điều gì?",
+      "options": [
+        { "id": "a", "text": "Một dạng địa hình." },
+        { "id": "b", "text": "Một dạng sinh thái." },
+        { "id": "c", "text": "Một dạng khí hậu." },
+        { "id": "d", "text": "Một dạng địa chất." }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Trong đoạn 6, **\"lãnh nguyên\"** được giải thích ngay sau đó là *\"quần xã sinh vật lạnh nhất hành tinh\"*, thuộc lĩnh vực sinh thái học (**một dạng sinh thái**). **Đáp án: B.**"
+    },
+    {
+      "id": "q18",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "**Câu 58:** Bài viết đề cập tới ngôi làng **Russkoye Ustye** nhằm minh họa điều gì?",
+      "options": [
+        { "id": "a", "text": "Người dân hưởng lợi từ việc canh tác nông nghiệp trên mảnh đất trước kia toàn băng." },
+        { "id": "b", "text": "Biến đổi khí hậu vùng cực đang làm đảo lộn cuộc sống của người dân bản địa." },
+        { "id": "c", "text": "Biến đổi khí hậu khiến tỉ lệ người mắc các bệnh dị ứng thời tiết ngày càng tăng." },
+        { "id": "d", "text": "Giao thông đi lại tại một số nơi vùng cực đang trở nên thuận lợi hơn nhờ băng tan." }
+      ],
+      "correctOptionId": "b",
+      "explanation": "Ngôi làng **Russkoye Ustye** là dẫn chứng cụ thể cho thấy biến đổi khí hậu đang làm đảo lộn cuộc sống người dân bản địa: nhà cửa chìm xuống sông, không có băng để đi xe trượt tuyết, người dân đau đầu và gặp vấn đề về da, cá lặn sâu khiến ngư dân khốn khổ. **Đáp án: B.**"
+    },
+    {
+      "id": "q19",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "**Câu 59:** Tại sao các chính trị gia có vẻ đang làm ngơ trước thực trạng biến đổi khí hậu tại vùng cực?",
+      "options": [
+        { "id": "a", "text": "Họ quan tâm tới những lợi ích kinh tế và địa chính trị tại các nơi này hơn." },
+        { "id": "b", "text": "Họ cho rằng những nơi này quá xa xôi và không có giá trị kinh tế chính trị." },
+        { "id": "c", "text": "Họ quan tâm tới các vấn đề đời sống xã hội cấp bách hơn ở quốc gia của họ." },
+        { "id": "d", "text": "Họ nghi ngờ các kết luận khoa học về sự biến đổi khí hậu tại các vùng cực." }
+      ],
+      "correctOptionId": "a",
+      "explanation": "Đoạn 7 nêu rõ: *\"các nhà chính trị lại dường như đang quan tâm hơn tới khía cạnh kinh tế và quyền kiểm soát Bắc Cực\"* vì nơi đây chứa nguồn tài nguyên khổng lồ ($30\\%$ khí đốt, $13\\%$ dầu mỏ, nhiều kim loại hiếm). **Đáp án: A.**"
+    },
+    {
+      "id": "q20",
+      "type": "single_choice",
+      "points": 1.0,
+      "passageId": "p2",
+      "prompt": "**Câu 60:** Ở cuối bài viết, tác giả bày tỏ thái độ gì?",
+      "options": [
+        { "id": "a", "text": "Bàng quan." },
+        { "id": "b", "text": "Hoài nghi." },
+        { "id": "c", "text": "Bức xúc." },
+        { "id": "d", "text": "Lạc quan." }
+      ],
+      "correctOptionId": "c",
+      "explanation": "Qua sự đối lập giữa nỗi lo lắng của người dân, các nhà khoa học với sự thờ ơ của các nhà chính trị chỉ quan tâm đến lợi ích kinh tế và quyền kiểm soát tài nguyên khi băng tan, tác giả bày tỏ thái độ **bức xúc**, không đồng tình. **Đáp án: C.**"
+    }
+  ]
+}
